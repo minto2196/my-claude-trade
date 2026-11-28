@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T12:16:46+00:00",
+ "generated_at": "2026-11-28T18:03:48+00:00",
  "branch": "main",
  "folder": "trade-records",
  "files": [
@@ -70,14 +70,11 @@
    "name": "2026-W46_2026-11-09.xlsx"
   }
  ],
- "size_bytes": 3287542,
+ "size_bytes": 3288097,
  "git_bytes": 0,
  "limit_bytes": 1073741824,
  "warning": null,
- "made_this_run": [
-  "reports/2026/11-November/week-48_2026-11-23_to_2026-11-29.pdf",
-  "reports/2026/11-November/monthly-report_2026-11_November.pdf"
- ],
+ "made_this_run": [],
  "removed_this_run": [],
  "journal_orders": 1033
 }
