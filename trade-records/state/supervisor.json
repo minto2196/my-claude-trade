@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-29T23:43:27+00:00",
- "next_check": "2026-11-30T00:43:27+00:00",
- "overall": "ok",
+ "generated_at": "2026-11-30T04:32:30+00:00",
+ "next_check": "2026-11-30T05:32:30+00:00",
+ "overall": "warn",
  "supervisors": [
   {
    "name": "Data watch",
@@ -14,7 +14,7 @@
     },
     {
      "status": "ok",
-     "text": "Portfolio snapshot is fresh (0 min old)."
+     "text": "Portfolio snapshot is fresh (1 min old)."
     }
    ]
   },
@@ -25,7 +25,7 @@
    "checks": [
     {
      "status": "ok",
-     "text": "Agent ran 0 min ago."
+     "text": "Agent ran 1 min ago."
     },
     {
      "status": "ok",
@@ -63,19 +63,15 @@
   {
    "name": "Records watch",
    "role": "Journal, Excel and PDF reports, storage",
-   "status": "ok",
+   "status": "warn",
    "checks": [
     {
      "status": "ok",
      "text": "Journal complete: 1033 order(s) recorded."
     },
     {
-     "status": "ok",
-     "text": "This week's Excel journal exists."
-    },
-    {
-     "status": "ok",
-     "text": "This week's PDF report is filed."
+     "status": "warn",
+     "text": "This week's Excel journal hasn't been created yet."
     },
     {
      "status": "ok",
@@ -95,5 +91,11 @@
    ]
   }
  ],
- "comments": []
+ "comments": [
+  {
+   "level": "warn",
+   "supervisor": "Records watch",
+   "text": "This week's Excel journal hasn't been created yet."
+  }
+ ]
 }
