@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-30T04:32:30+00:00",
- "next_check": "2026-11-30T05:32:30+00:00",
- "overall": "warn",
+ "generated_at": "2026-11-30T14:25:15+00:00",
+ "next_check": "2026-11-30T15:25:15+00:00",
+ "overall": "ok",
  "supervisors": [
   {
    "name": "Data watch",
@@ -14,7 +14,7 @@
     },
     {
      "status": "ok",
-     "text": "Portfolio snapshot is fresh (1 min old)."
+     "text": "Portfolio snapshot is fresh (0 min old)."
     }
    ]
   },
@@ -25,15 +25,15 @@
    "checks": [
     {
      "status": "ok",
-     "text": "Agent ran 1 min ago."
+     "text": "Agent ran 0 min ago."
     },
     {
      "status": "ok",
-     "text": "Funnel normal: 13,198 \u2192 5,000 \u2192 500 \u2192 19 buy-ready (4+/5 green)."
+     "text": "Funnel normal: 13,205 \u2192 5,000 \u2192 500 \u2192 19 buy-ready (4+/5 green)."
     },
     {
      "status": "ok",
-     "text": "94% of stocks pass 'data is real'."
+     "text": "84% of stocks pass 'data is real'."
     },
     {
      "status": "ok",
@@ -63,15 +63,15 @@
   {
    "name": "Records watch",
    "role": "Journal, Excel and PDF reports, storage",
-   "status": "warn",
+   "status": "ok",
    "checks": [
     {
      "status": "ok",
      "text": "Journal complete: 1033 order(s) recorded."
     },
     {
-     "status": "warn",
-     "text": "This week's Excel journal hasn't been created yet."
+     "status": "ok",
+     "text": "This week's Excel journal exists."
     },
     {
      "status": "ok",
@@ -91,11 +91,5 @@
    ]
   }
  ],
- "comments": [
-  {
-   "level": "warn",
-   "supervisor": "Records watch",
-   "text": "This week's Excel journal hasn't been created yet."
-  }
- ]
+ "comments": []
 }
