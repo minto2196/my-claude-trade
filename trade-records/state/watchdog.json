@@ -8,245 +8,247 @@
   "low": 0.7,
   "high": 0.7
  },
- "checks": 22,
- "actions_today": [],
- "state": "watching",
- "next_open": "2026-11-30T14:30:00+00:00",
- "generated_at": "2026-11-30T14:51:00+00:00",
- "style": "swing",
- "style_why": "the last 20 scalp trades lost $102.45, so the bot holds for days instead",
- "minutes_to_close": 369,
- "groups": [
+ "checks": 32,
+ "actions_today": [
   {
-   "symbol": "CMCSA",
-   "group": "high",
-   "label": "High risk",
-   "reasons": [
-    "down 2.3% today"
-   ],
-   "price": 25.47,
-   "entry": 24.3,
-   "highest": 26.175,
-   "line": 24.87,
-   "line_pct": 5.0,
-   "take_profit_pct": null,
-   "hourly_move_pct": null,
-   "plpc": 4.81,
-   "day_pct": -2.34,
-   "to_line_pct": 2.41
+   "time": "2026-11-30T14:52:02+00:00",
+   "symbol": "CB",
+   "side": "sell",
+   "qty": "21.077661761",
+   "reason": "Safe: price $380.42 reached its sell line $382.20 (0.35% under the high $383.54), +2.9%",
+   "status": "pending_new"
   },
   {
+   "time": "2026-11-30T14:52:03+00:00",
+   "symbol": "CMCSA",
+   "side": "sell",
+   "qty": "319.434979423",
+   "reason": "High risk: price $25.51 reached its sell line $25.98 (0.73% under the high $26.18), +5.0%",
+   "status": "pending_new"
+  },
+  {
+   "time": "2026-11-30T14:52:05+00:00",
+   "symbol": "COST",
+   "side": "sell",
+   "qty": "3.572766789",
+   "reason": "Low risk: price $1,088.78 reached its sell line $1,096.84 (0.39% under the high $1,101.13), -0.2%",
+   "status": "pending_new"
+  },
+  {
+   "time": "2026-11-30T14:52:06+00:00",
+   "symbol": "DUK",
+   "side": "sell",
+   "qty": "60.671104882",
+   "reason": "Safe: price $131.50 reached its sell line $132.33 (0.37% under the high $132.82), +2.4%",
+   "status": "pending_new"
+  },
+  {
+   "time": "2026-11-30T14:52:07+00:00",
+   "symbol": "GWW",
+   "side": "sell",
+   "qty": "2.824166124",
+   "reason": "Low risk: price $1,432.23 reached its sell line $1,432.62 (0.7% under the high $1,442.72), +3.6%",
+   "status": "pending_new"
+  },
+  {
+   "time": "2026-11-30T14:52:08+00:00",
+   "symbol": "ICE",
+   "side": "sell",
+   "qty": "44.893917472",
+   "reason": "Take profit: +3.25% (target +0.49%)",
+   "status": "pending_new"
+  },
+  {
+   "time": "2026-11-30T14:52:09+00:00",
    "symbol": "KR",
+   "side": "sell",
+   "qty": "57.226098575",
+   "reason": "High risk: price $67.71 reached its sell line $70.71 (0.57% under the high $71.11), +0.5%",
+   "status": "pending_new"
+  },
+  {
+   "time": "2026-11-30T14:52:10+00:00",
+   "symbol": "MDLZ",
+   "side": "sell",
+   "qty": "59.326429227",
+   "reason": "High risk: price $66.72 reached its sell line $68.07 (0.48% under the high $68.40), +2.0%",
+   "status": "pending_new"
+  },
+  {
+   "time": "2026-11-30T14:52:11+00:00",
+   "symbol": "NI",
+   "side": "sell",
+   "qty": "173.540979955",
+   "reason": "Safe: price $45.20 reached its sell line $45.24 (0.43% under the high $45.44), +0.7%",
+   "status": "pending_new"
+  },
+  {
+   "time": "2026-11-30T14:52:12+00:00",
+   "symbol": "PG",
+   "side": "sell",
+   "qty": "45.591516149",
+   "reason": "Low risk: price $173.11 reached its sell line $173.98 (0.32% under the high $174.54), +1.9%",
+   "status": "pending_new"
+  },
+  {
+   "time": "2026-11-30T14:52:13+00:00",
+   "symbol": "ROP",
+   "side": "sell",
+   "qty": "4.249343186",
+   "reason": "High risk: price $479.62 reached its sell line $484.87 (0.57% under the high $487.65), +5.0%",
+   "status": "pending_new"
+  },
+  {
+   "time": "2026-11-30T14:52:14+00:00",
+   "symbol": "RPRX",
+   "side": "sell",
+   "qty": "111.746116916",
+   "reason": "Low risk: price $70.16 reached its sell line $71.06 (0.58% under the high $71.47), -0.9%",
+   "status": "pending_new"
+  }
+ ],
+ "state": "watching",
+ "next_open": "2026-11-30T14:30:00+00:00",
+ "generated_at": "2026-11-30T15:01:05+00:00",
+ "style": "scalp",
+ "style_why": "last 20 scalp trade(s): +$985.66",
+ "minutes_to_close": 359,
+ "groups": [
+  {
+   "symbol": "BBIO",
    "group": "high",
    "label": "High risk",
    "reasons": [
-    "a red check: organic",
     "only 3 of 5 green",
     "down 2.3% today"
    ],
-   "price": 67.79,
-   "entry": 67.36,
-   "highest": 71.115,
-   "line": 67.56,
-   "line_pct": 5.0,
-   "take_profit_pct": null,
-   "hourly_move_pct": null,
-   "plpc": 0.64,
-   "day_pct": -2.26,
-   "to_line_pct": 0.34
+   "price": 89.04,
+   "entry": 89.19,
+   "highest": 89.19,
+   "line": 88.25,
+   "line_pct": 1.05,
+   "take_profit_pct": 1.05,
+   "hourly_move_pct": 1.05,
+   "plpc": -0.17,
+   "day_pct": -2.28,
+   "to_line_pct": 0.9
   },
   {
-   "symbol": "MDLZ",
-   "group": "high",
-   "label": "High risk",
-   "reasons": [
-    "a red check: organic",
-    "only 3 of 5 green"
-   ],
-   "price": 66.79,
-   "entry": 65.42,
-   "highest": 68.4,
-   "line": 64.98,
-   "line_pct": 5.0,
-   "take_profit_pct": null,
-   "hourly_move_pct": null,
-   "plpc": 2.09,
-   "day_pct": -1.45,
-   "to_line_pct": 2.79
-  },
-  {
-   "symbol": "ROP",
-   "group": "high",
-   "label": "High risk",
-   "reasons": [
-    "only 3 of 5 green"
-   ],
-   "price": 479.52,
-   "entry": 456.75,
-   "highest": 487.65,
-   "line": 463.27,
-   "line_pct": 5.0,
-   "take_profit_pct": null,
-   "hourly_move_pct": null,
-   "plpc": 4.99,
-   "day_pct": -1.02,
-   "to_line_pct": 3.51
-  },
-  {
-   "symbol": "COST",
+   "symbol": "ADP",
    "group": "low",
    "label": "Low risk",
    "reasons": [
-    "4 of 5 green",
+    "-0.0% from the buy price",
+    "down 1.2% today"
+   ],
+   "price": 315.46,
+   "entry": 315.5693,
+   "highest": 315.5693,
+   "line": 314.09,
+   "line_pct": 0.47,
+   "take_profit_pct": 0.47,
+   "hourly_move_pct": 0.47,
+   "plpc": -0.03,
+   "day_pct": -1.24,
+   "to_line_pct": 0.44
+  },
+  {
+   "symbol": "DLTR",
+   "group": "low",
+   "label": "Low risk",
+   "reasons": [
+    "swings \u00b13.1% a day"
+   ],
+   "price": 147.74,
+   "entry": 147.64,
+   "highest": 147.74,
+   "line": 145.65,
+   "line_pct": 1.35,
+   "take_profit_pct": 1.35,
+   "hourly_move_pct": 1.35,
+   "plpc": 0.07,
+   "day_pct": -0.53,
+   "to_line_pct": 1.43
+  },
+  {
+   "symbol": "MSI",
+   "group": "low",
+   "label": "Low risk",
+   "reasons": [
     "-0.1% from the buy price"
    ],
-   "price": 1089.055,
-   "entry": 1090.47,
-   "highest": 1101.135,
-   "line": 1035.95,
-   "line_pct": 5.0,
-   "take_profit_pct": null,
-   "hourly_move_pct": null,
-   "plpc": -0.13,
-   "day_pct": -0.8,
-   "to_line_pct": 5.13
+   "price": 539.4,
+   "entry": 539.794,
+   "highest": 539.794,
+   "line": 537.15,
+   "line_pct": 0.49,
+   "take_profit_pct": 0.49,
+   "hourly_move_pct": 0.49,
+   "plpc": -0.07,
+   "day_pct": -1.0,
+   "to_line_pct": 0.42
   },
   {
-   "symbol": "GWW",
+   "symbol": "WTW",
    "group": "low",
    "label": "Low risk",
    "reasons": [
-    "4 of 5 green"
+    "down 1.3% today"
    ],
-   "price": 1432.23,
-   "entry": 1382.1,
-   "highest": 1442.72,
-   "line": 1370.58,
-   "line_pct": 5.0,
-   "take_profit_pct": null,
-   "hourly_move_pct": null,
-   "plpc": 3.63,
-   "day_pct": 0.03,
-   "to_line_pct": 4.5
+   "price": 355.34,
+   "entry": 355.212,
+   "highest": 355.34,
+   "line": 353.08,
+   "line_pct": 0.6,
+   "take_profit_pct": 0.6,
+   "hourly_move_pct": 0.6,
+   "plpc": 0.04,
+   "day_pct": -1.25,
+   "to_line_pct": 0.64
   },
   {
-   "symbol": "PG",
-   "group": "low",
-   "label": "Low risk",
-   "reasons": [
-    "4 of 5 green"
-   ],
-   "price": 173.19,
-   "entry": 169.9606,
-   "highest": 174.5402,
-   "line": 165.81,
-   "line_pct": 5.0,
-   "take_profit_pct": null,
-   "hourly_move_pct": null,
-   "plpc": 1.9,
-   "day_pct": 0.19,
-   "to_line_pct": 4.45
-  },
-  {
-   "symbol": "RPRX",
-   "group": "low",
-   "label": "Low risk",
-   "reasons": [
-    "-1.0% from the buy price",
-    "down 1.1% today"
-   ],
-   "price": 70.1,
-   "entry": 70.8113,
-   "highest": 71.47,
-   "line": 67.27,
-   "line_pct": 5.0,
-   "take_profit_pct": null,
-   "hourly_move_pct": null,
-   "plpc": -1.0,
-   "day_pct": -1.07,
-   "to_line_pct": 4.21
-  },
-  {
-   "symbol": "CB",
+   "symbol": "DIS",
    "group": "safe",
    "label": "Safe",
    "reasons": [
-    "5 of 5 green, calm (\u00b11.1% a day)",
-    "+2.9% from the buy price"
+    "5 of 5 green, calm (\u00b11.5% a day)",
+    "+0.0% from the buy price"
    ],
-   "price": 380.22,
-   "entry": 369.68,
-   "highest": 383.54,
-   "line": 364.36,
-   "line_pct": 5.0,
-   "take_profit_pct": null,
-   "hourly_move_pct": null,
-   "plpc": 2.85,
-   "day_pct": -0.21,
-   "to_line_pct": 4.35
+   "price": 127.06,
+   "entry": 127.0,
+   "highest": 127.06,
+   "line": 126.21,
+   "line_pct": 0.62,
+   "take_profit_pct": 0.62,
+   "hourly_move_pct": 0.62,
+   "plpc": 0.05,
+   "day_pct": -0.14,
+   "to_line_pct": 0.67
   },
   {
-   "symbol": "DUK",
-   "group": "safe",
-   "label": "Safe",
-   "reasons": [
-    "5 of 5 green, calm (\u00b11.1% a day)",
-    "+2.4% from the buy price"
-   ],
-   "price": 131.55,
-   "entry": 128.43,
-   "highest": 132.82,
-   "line": 126.18,
-   "line_pct": 5.0,
-   "take_profit_pct": null,
-   "hourly_move_pct": null,
-   "plpc": 2.43,
-   "day_pct": -0.27,
-   "to_line_pct": 4.26
-  },
-  {
-   "symbol": "ICE",
+   "symbol": "SONY",
    "group": "safe",
    "label": "Safe",
    "reasons": [
     "5 of 5 green, calm (\u00b11.6% a day)",
-    "+3.2% from the buy price"
+    "+0.0% from the buy price"
    ],
-   "price": 178.36,
-   "entry": 172.79,
-   "highest": 178.94,
-   "line": 169.99,
-   "line_pct": 5.0,
-   "take_profit_pct": null,
-   "hourly_move_pct": null,
-   "plpc": 3.22,
-   "day_pct": -0.07,
-   "to_line_pct": 4.92
-  },
-  {
-   "symbol": "NI",
-   "group": "safe",
-   "label": "Safe",
-   "reasons": [
-    "5 of 5 green, calm (\u00b11.1% a day)",
-    "+0.7% from the buy price"
-   ],
-   "price": 45.2,
-   "entry": 44.9,
-   "highest": 45.44,
-   "line": 43.17,
-   "line_pct": 5.0,
-   "take_profit_pct": null,
-   "hourly_move_pct": null,
-   "plpc": 0.67,
-   "day_pct": 0.0,
-   "to_line_pct": 4.7
+   "price": 27.75,
+   "entry": 27.74,
+   "highest": 27.75,
+   "line": 27.58,
+   "line_pct": 0.56,
+   "take_profit_pct": 0.56,
+   "hourly_move_pct": 0.56,
+   "plpc": 0.04,
+   "day_pct": -0.79,
+   "to_line_pct": 0.62
   }
  ],
  "counts": {
-  "safe": 4,
+  "safe": 2,
   "low": 4,
-  "high": 4
+  "high": 1
  },
  "error": null,
  "peaks": {
@@ -261,6 +263,13 @@
   "ICE": 178.94,
   "PG": 174.5402,
   "KR": 71.115,
-  "RPRX": 71.47
+  "RPRX": 71.47,
+  "ADP": 315.56926,
+  "BBIO": 89.19,
+  "DIS": 127.06,
+  "DLTR": 147.74,
+  "MSI": 539.793976,
+  "SONY": 27.75,
+  "WTW": 355.34
  }
 }
