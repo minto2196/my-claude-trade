@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T18:22:44+00:00",
- "next_check": "2026-11-30T19:22:44+00:00",
+ "generated_at": "2026-11-30T19:17:52+00:00",
+ "next_check": "2026-11-30T20:17:52+00:00",
  "overall": "alert",
  "supervisors": [
   {
@@ -29,11 +29,11 @@
     },
     {
      "status": "ok",
-     "text": "Funnel normal: 13,199 \u2192 5,000 \u2192 500 \u2192 19 buy-ready (4+/5 green)."
+     "text": "Funnel normal: 13,199 \u2192 5,000 \u2192 500 \u2192 20 buy-ready (4+/5 green)."
     },
     {
      "status": "ok",
-     "text": "93% of stocks pass 'data is real'."
+     "text": "92% of stocks pass 'data is real'."
     },
     {
      "status": "ok",
@@ -90,11 +90,11 @@
    "checks": [
     {
      "status": "alert",
-     "text": "4 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/46470241665"
+     "text": "4 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/46491532768"
     },
     {
      "status": "alert",
-     "text": "The every-minute watchdog hasn't reported for 196 minutes while the market is open. Held stocks are only checked every 5 minutes."
+     "text": "The every-minute watchdog hasn't reported for 251 minutes while the market is open. Held stocks are only checked every 5 minutes."
     }
    ]
   }
@@ -103,12 +103,12 @@
   {
    "level": "alert",
    "supervisor": "Schedule watch",
-   "text": "4 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/46470241665"
+   "text": "4 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/46491532768"
   },
   {
    "level": "alert",
    "supervisor": "Schedule watch",
-   "text": "The every-minute watchdog hasn't reported for 196 minutes while the market is open. Held stocks are only checked every 5 minutes."
+   "text": "The every-minute watchdog hasn't reported for 251 minutes while the market is open. Held stocks are only checked every 5 minutes."
   }
  ]
 }
