@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T17:10:40+00:00",
+ "generated_at": "2026-11-30T17:16:35+00:00",
  "branch": "main",
  "folder": "trade-records",
  "files": [
@@ -70,7 +70,7 @@
    "name": "2026-W47_2026-11-16.xlsx"
   }
  ],
- "size_bytes": 3385768,
+ "size_bytes": 3385733,
  "git_bytes": 0,
  "limit_bytes": 1073741824,
  "warning": null,
