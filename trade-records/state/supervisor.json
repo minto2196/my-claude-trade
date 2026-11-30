@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-30T14:25:15+00:00",
- "next_check": "2026-11-30T15:25:15+00:00",
- "overall": "ok",
+ "generated_at": "2026-11-30T15:25:53+00:00",
+ "next_check": "2026-11-30T16:25:53+00:00",
+ "overall": "alert",
  "supervisors": [
   {
    "name": "Data watch",
@@ -14,7 +14,7 @@
     },
     {
      "status": "ok",
-     "text": "Portfolio snapshot is fresh (0 min old)."
+     "text": "Portfolio snapshot is fresh (1 min old)."
     }
    ]
   },
@@ -29,15 +29,15 @@
     },
     {
      "status": "ok",
-     "text": "Funnel normal: 13,205 \u2192 5,000 \u2192 500 \u2192 19 buy-ready (4+/5 green)."
+     "text": "Funnel normal: 13,199 \u2192 5,000 \u2192 500 \u2192 25 buy-ready (4+/5 green)."
     },
     {
      "status": "ok",
-     "text": "84% of stocks pass 'data is real'."
+     "text": "94% of stocks pass 'data is real'."
     },
     {
      "status": "ok",
-     "text": "Time machine judged the shortlist: 180 of 502 have a green past."
+     "text": "Time machine judged the shortlist: 178 of 500 have a green past."
     }
    ]
   },
@@ -56,7 +56,11 @@
     },
     {
      "status": "ok",
-     "text": "12 position(s), 0 open order(s), no stop-loss missed."
+     "text": "Alpaca stop orders at \u22125% protect 7 position(s)."
+    },
+    {
+     "status": "ok",
+     "text": "7 position(s), 7 open order(s), no stop-loss missed."
     }
    ]
   },
@@ -67,7 +71,7 @@
    "checks": [
     {
      "status": "ok",
-     "text": "Journal complete: 1033 order(s) recorded."
+     "text": "Journal complete: 1055 order(s) recorded."
     },
     {
      "status": "ok",
@@ -75,21 +79,36 @@
     },
     {
      "status": "ok",
-     "text": "Repository storage 14.8 MB of 1 GB."
+     "text": "Repository storage 15.1 MB of 1 GB."
     }
    ]
   },
   {
    "name": "Schedule watch",
    "role": "GitHub Actions runs and gaps",
-   "status": "ok",
+   "status": "alert",
    "checks": [
     {
-     "status": "ok",
-     "text": "1 run(s) in the last 3 hours, none failed."
+     "status": "alert",
+     "text": "1 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/46438611514"
+    },
+    {
+     "status": "alert",
+     "text": "The every-minute watchdog hasn't reported for 19 minutes while the market is open. Held stocks are only checked every 5 minutes."
     }
    ]
   }
  ],
- "comments": []
+ "comments": [
+  {
+   "level": "alert",
+   "supervisor": "Schedule watch",
+   "text": "1 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/46438611514"
+  },
+  {
+   "level": "alert",
+   "supervisor": "Schedule watch",
+   "text": "The every-minute watchdog hasn't reported for 19 minutes while the market is open. Held stocks are only checked every 5 minutes."
+  }
+ ]
 }
