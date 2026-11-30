@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T17:22:37+00:00",
- "next_check": "2026-11-30T18:22:37+00:00",
+ "generated_at": "2026-11-30T18:22:44+00:00",
+ "next_check": "2026-11-30T19:22:44+00:00",
  "overall": "alert",
  "supervisors": [
   {
@@ -79,7 +79,7 @@
     },
     {
      "status": "ok",
-     "text": "Repository storage 15.2 MB of 1 GB."
+     "text": "Repository storage 15.5 MB of 1 GB."
     }
    ]
   },
@@ -90,11 +90,11 @@
    "checks": [
     {
      "status": "alert",
-     "text": "5 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/46470241665"
+     "text": "4 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/46470241665"
     },
     {
      "status": "alert",
-     "text": "The every-minute watchdog hasn't reported for 136 minutes while the market is open. Held stocks are only checked every 5 minutes."
+     "text": "The every-minute watchdog hasn't reported for 196 minutes while the market is open. Held stocks are only checked every 5 minutes."
     }
    ]
   }
@@ -103,12 +103,12 @@
   {
    "level": "alert",
    "supervisor": "Schedule watch",
-   "text": "5 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/46470241665"
+   "text": "4 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/46470241665"
   },
   {
    "level": "alert",
    "supervisor": "Schedule watch",
-   "text": "The every-minute watchdog hasn't reported for 136 minutes while the market is open. Held stocks are only checked every 5 minutes."
+   "text": "The every-minute watchdog hasn't reported for 196 minutes while the market is open. Held stocks are only checked every 5 minutes."
   }
  ]
 }
