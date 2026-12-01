@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T09:02:49+00:00",
- "next_check": "2026-12-01T10:02:49+00:00",
+ "generated_at": "2026-12-01T14:25:02+00:00",
+ "next_check": "2026-12-01T15:25:02+00:00",
  "overall": "alert",
  "supervisors": [
   {
@@ -21,7 +21,7 @@
   {
    "name": "Scan watch",
    "role": "Market scan and the four checks",
-   "status": "ok",
+   "status": "alert",
    "checks": [
     {
      "status": "ok",
@@ -29,11 +29,11 @@
     },
     {
      "status": "ok",
-     "text": "Funnel normal: 13,205 \u2192 5,000 \u2192 500 \u2192 22 buy-ready (4+/5 green)."
+     "text": "Funnel normal: 13,202 \u2192 5,000 \u2192 500 \u2192 20 buy-ready (4+/5 green)."
     },
     {
-     "status": "ok",
-     "text": "91% of stocks pass 'data is real'."
+     "status": "alert",
+     "text": "Only 79% of stocks pass 'data is real'. The price feed itself may be broken; buys should not be trusted."
     },
     {
      "status": "ok",
@@ -90,12 +90,17 @@
    "checks": [
     {
      "status": "ok",
-     "text": "2 run(s) in the last 3 hours, none failed, longest gap 137 min."
+     "text": "1 run(s) in the last 3 hours, none failed."
     }
    ]
   }
  ],
  "comments": [
+  {
+   "level": "alert",
+   "supervisor": "Scan watch",
+   "text": "Only 79% of stocks pass 'data is real'. The price feed itself may be broken; buys should not be trusted."
+  },
   {
    "level": "alert",
    "supervisor": "Trade watch",
