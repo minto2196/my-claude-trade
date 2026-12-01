@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-30T20:12:56+00:00",
- "next_check": "2026-11-30T21:12:56+00:00",
- "overall": "alert",
+ "generated_at": "2026-12-01T06:46:32+00:00",
+ "next_check": "2026-12-01T07:46:32+00:00",
+ "overall": "ok",
  "supervisors": [
   {
    "name": "Data watch",
@@ -25,19 +25,19 @@
    "checks": [
     {
      "status": "ok",
-     "text": "Agent ran 0 min ago."
+     "text": "Agent ran 1 min ago."
     },
     {
      "status": "ok",
-     "text": "Funnel normal: 13,199 \u2192 5,000 \u2192 500 \u2192 20 buy-ready (4+/5 green)."
+     "text": "Funnel normal: 13,228 \u2192 5,000 \u2192 500 \u2192 22 buy-ready (4+/5 green)."
     },
     {
      "status": "ok",
-     "text": "92% of stocks pass 'data is real'."
+     "text": "91% of stocks pass 'data is real'."
     },
     {
      "status": "ok",
-     "text": "Time machine judged the shortlist: 178 of 500 have a green past."
+     "text": "Time machine judged the shortlist: 177 of 500 have a green past."
     }
    ]
   },
@@ -56,11 +56,7 @@
     },
     {
      "status": "ok",
-     "text": "Alpaca stop orders at \u22125% protect 12 position(s)."
-    },
-    {
-     "status": "ok",
-     "text": "12 position(s), 12 open order(s), no stop-loss missed."
+     "text": "12 position(s), 0 open order(s), no stop-loss missed."
     }
    ]
   },
@@ -79,36 +75,21 @@
     },
     {
      "status": "ok",
-     "text": "Repository storage 15.5 MB of 1 GB."
+     "text": "Repository storage 15.9 MB of 1 GB."
     }
    ]
   },
   {
    "name": "Schedule watch",
    "role": "GitHub Actions runs and gaps",
-   "status": "alert",
+   "status": "ok",
    "checks": [
     {
-     "status": "alert",
-     "text": "3 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/46495557744"
-    },
-    {
-     "status": "alert",
-     "text": "The every-minute watchdog hasn't reported for 306 minutes while the market is open. Held stocks are only checked every 5 minutes."
+     "status": "ok",
+     "text": "1 run(s) in the last 3 hours, none failed."
     }
    ]
   }
  ],
- "comments": [
-  {
-   "level": "alert",
-   "supervisor": "Schedule watch",
-   "text": "3 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/46495557744"
-  },
-  {
-   "level": "alert",
-   "supervisor": "Schedule watch",
-   "text": "The every-minute watchdog hasn't reported for 306 minutes while the market is open. Held stocks are only checked every 5 minutes."
-  }
- ]
+ "comments": []
 }
