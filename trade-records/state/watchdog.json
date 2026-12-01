@@ -1,6 +1,6 @@
 {
- "started_at": "2026-12-01T02:46:17+00:00",
- "day": "2026-11-30",
+ "started_at": "2026-12-01T08:31:27+00:00",
+ "day": "2026-12-01",
  "mode": "on",
  "paper": true,
  "line_pct": {
@@ -9,105 +9,8 @@
   "high": 0.7
  },
  "checks": 0,
- "actions_today": [
-  {
-   "time": "2026-11-30T14:52:02+00:00",
-   "symbol": "CB",
-   "side": "sell",
-   "qty": "21.077661761",
-   "reason": "Safe: price $380.42 reached its sell line $382.20 (0.35% under the high $383.54), +2.9%",
-   "status": "pending_new"
-  },
-  {
-   "time": "2026-11-30T14:52:03+00:00",
-   "symbol": "CMCSA",
-   "side": "sell",
-   "qty": "319.434979423",
-   "reason": "High risk: price $25.51 reached its sell line $25.98 (0.73% under the high $26.18), +5.0%",
-   "status": "pending_new"
-  },
-  {
-   "time": "2026-11-30T14:52:05+00:00",
-   "symbol": "COST",
-   "side": "sell",
-   "qty": "3.572766789",
-   "reason": "Low risk: price $1,088.78 reached its sell line $1,096.84 (0.39% under the high $1,101.13), -0.2%",
-   "status": "pending_new"
-  },
-  {
-   "time": "2026-11-30T14:52:06+00:00",
-   "symbol": "DUK",
-   "side": "sell",
-   "qty": "60.671104882",
-   "reason": "Safe: price $131.50 reached its sell line $132.33 (0.37% under the high $132.82), +2.4%",
-   "status": "pending_new"
-  },
-  {
-   "time": "2026-11-30T14:52:07+00:00",
-   "symbol": "GWW",
-   "side": "sell",
-   "qty": "2.824166124",
-   "reason": "Low risk: price $1,432.23 reached its sell line $1,432.62 (0.7% under the high $1,442.72), +3.6%",
-   "status": "pending_new"
-  },
-  {
-   "time": "2026-11-30T14:52:08+00:00",
-   "symbol": "ICE",
-   "side": "sell",
-   "qty": "44.893917472",
-   "reason": "Take profit: +3.25% (target +0.49%)",
-   "status": "pending_new"
-  },
-  {
-   "time": "2026-11-30T14:52:09+00:00",
-   "symbol": "KR",
-   "side": "sell",
-   "qty": "57.226098575",
-   "reason": "High risk: price $67.71 reached its sell line $70.71 (0.57% under the high $71.11), +0.5%",
-   "status": "pending_new"
-  },
-  {
-   "time": "2026-11-30T14:52:10+00:00",
-   "symbol": "MDLZ",
-   "side": "sell",
-   "qty": "59.326429227",
-   "reason": "High risk: price $66.72 reached its sell line $68.07 (0.48% under the high $68.40), +2.0%",
-   "status": "pending_new"
-  },
-  {
-   "time": "2026-11-30T14:52:11+00:00",
-   "symbol": "NI",
-   "side": "sell",
-   "qty": "173.540979955",
-   "reason": "Safe: price $45.20 reached its sell line $45.24 (0.43% under the high $45.44), +0.7%",
-   "status": "pending_new"
-  },
-  {
-   "time": "2026-11-30T14:52:12+00:00",
-   "symbol": "PG",
-   "side": "sell",
-   "qty": "45.591516149",
-   "reason": "Low risk: price $173.11 reached its sell line $173.98 (0.32% under the high $174.54), +1.9%",
-   "status": "pending_new"
-  },
-  {
-   "time": "2026-11-30T14:52:13+00:00",
-   "symbol": "ROP",
-   "side": "sell",
-   "qty": "4.249343186",
-   "reason": "High risk: price $479.62 reached its sell line $484.87 (0.57% under the high $487.65), +5.0%",
-   "status": "pending_new"
-  },
-  {
-   "time": "2026-11-30T14:52:14+00:00",
-   "symbol": "RPRX",
-   "side": "sell",
-   "qty": "111.746116916",
-   "reason": "Low risk: price $70.16 reached its sell line $71.06 (0.58% under the high $71.47), -0.9%",
-   "status": "pending_new"
-  }
- ],
+ "actions_today": [],
  "state": "sleeping",
  "next_open": "2026-12-01T14:30:00+00:00",
- "generated_at": "2026-12-01T02:46:17+00:00"
+ "generated_at": "2026-12-01T08:31:28+00:00"
 }
