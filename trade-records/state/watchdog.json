@@ -8,14 +8,14 @@
   "low": 0.7,
   "high": 0.7
  },
- "checks": 121,
+ "checks": 132,
  "actions_today": [],
  "state": "watching",
  "next_open": "2026-12-01T14:30:00+00:00",
- "generated_at": "2026-12-01T16:30:01+00:00",
+ "generated_at": "2026-12-01T16:41:02+00:00",
  "style": "swing",
  "style_why": "the last 20 scalp trades lost $219.56, so the bot holds for days instead",
- "minutes_to_close": 270,
+ "minutes_to_close": 259,
  "groups": [
   {
    "symbol": "CGON",
@@ -24,34 +24,34 @@
    "reasons": [
     "wild swings (\u00b14.1% a day)"
    ],
-   "price": 90.625,
+   "price": 90.67,
    "entry": 88.5,
    "highest": 90.93,
    "line": 86.38,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 2.4,
-   "day_pct": 0.63,
-   "to_line_pct": 4.91
+   "plpc": 2.45,
+   "day_pct": 0.68,
+   "to_line_pct": 4.97
   },
   {
    "symbol": "MCK",
    "group": "high",
    "label": "High risk",
    "reasons": [
-    "down 2.3% today"
+    "down 2.2% today"
    ],
-   "price": 1051.99,
+   "price": 1052.54,
    "entry": 1071.26,
    "highest": 1080.504,
    "line": 1017.7,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": -1.8,
-   "day_pct": -2.29,
-   "to_line_pct": 3.37
+   "plpc": -1.75,
+   "day_pct": -2.24,
+   "to_line_pct": 3.42
   },
   {
    "symbol": "CHYM",
@@ -60,16 +60,16 @@
    "reasons": [
     "swings \u00b13.0% a day"
    ],
-   "price": 34.295,
+   "price": 34.24,
    "entry": 33.75,
    "highest": 34.92,
    "line": 33.17,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 1.61,
-   "day_pct": 1.89,
-   "to_line_pct": 3.39
+   "plpc": 1.45,
+   "day_pct": 1.72,
+   "to_line_pct": 3.23
   },
   {
    "symbol": "EXC",
@@ -77,37 +77,37 @@
    "label": "Low risk",
    "reasons": [
     "4 of 5 green",
-    "-0.5% from the buy price"
+    "-0.6% from the buy price"
    ],
-   "price": 45.615,
+   "price": 45.58,
    "entry": 45.86,
    "highest": 46.1,
    "line": 43.57,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": -0.53,
-   "day_pct": -0.69,
-   "to_line_pct": 4.69
+   "plpc": -0.61,
+   "day_pct": -0.76,
+   "to_line_pct": 4.61
   },
   {
    "symbol": "LIN",
    "group": "low",
    "label": "Low risk",
    "reasons": [
-    "-1.3% from the buy price",
-    "down 1.4% today"
+    "-1.2% from the buy price",
+    "down 1.3% today"
    ],
-   "price": 522.71,
+   "price": 523.27,
    "entry": 529.61,
    "highest": 532.2825,
    "line": 503.13,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": -1.3,
-   "day_pct": -1.44,
-   "to_line_pct": 3.89
+   "plpc": -1.2,
+   "day_pct": -1.33,
+   "to_line_pct": 4.0
   },
   {
    "symbol": "REGN",
@@ -116,16 +116,16 @@
    "reasons": [
     "swings \u00b12.6% a day"
    ],
-   "price": 982.86,
+   "price": 983.315,
    "entry": 970.63,
    "highest": 984.4393,
    "line": 935.22,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 1.26,
-   "day_pct": 1.37,
-   "to_line_pct": 5.09
+   "plpc": 1.31,
+   "day_pct": 1.42,
+   "to_line_pct": 5.14
   },
   {
    "symbol": "ROP",
@@ -134,34 +134,52 @@
    "reasons": [
     "4 of 5 green"
    ],
-   "price": 483.015,
+   "price": 483.19,
    "entry": 480.13,
    "highest": 484.93,
    "line": 456.12,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 0.6,
-   "day_pct": 0.18,
-   "to_line_pct": 5.9
+   "plpc": 0.64,
+   "day_pct": 0.22,
+   "to_line_pct": 5.93
   },
   {
    "symbol": "SO",
    "group": "low",
    "label": "Low risk",
    "reasons": [
-    "-0.1% from the buy price"
+    "-0.2% from the buy price"
    ],
-   "price": 94.13,
+   "price": 94.035,
    "entry": 94.26,
    "highest": 94.89,
    "line": 89.55,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": -0.14,
-   "day_pct": -0.29,
-   "to_line_pct": 5.11
+   "plpc": -0.24,
+   "day_pct": -0.39,
+   "to_line_pct": 5.01
+  },
+  {
+   "symbol": "XEL",
+   "group": "low",
+   "label": "Low risk",
+   "reasons": [
+    "-0.0% from the buy price"
+   ],
+   "price": 80.585,
+   "entry": 80.6,
+   "highest": 81.38,
+   "line": 76.57,
+   "line_pct": 5.0,
+   "take_profit_pct": null,
+   "hourly_move_pct": null,
+   "plpc": -0.02,
+   "day_pct": -0.24,
+   "to_line_pct": 5.24
   },
   {
    "symbol": "CBOE",
@@ -188,17 +206,17 @@
    "label": "Safe",
    "reasons": [
     "5 of 5 green, calm (\u00b11.5% a day)",
-    "+2.5% from the buy price"
+    "+2.7% from the buy price"
    ],
-   "price": 130.61,
+   "price": 130.85,
    "entry": 127.46,
-   "highest": 130.615,
-   "line": 124.08,
+   "highest": 130.85,
+   "line": 124.31,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 2.47,
-   "day_pct": 1.57,
+   "plpc": 2.66,
+   "day_pct": 1.76,
    "to_line_pct": 5.26
   },
   {
@@ -207,42 +225,23 @@
    "label": "Safe",
    "reasons": [
     "5 of 5 green, calm (\u00b11.1% a day)",
-    "+1.7% from the buy price"
+    "+1.5% from the buy price"
    ],
-   "price": 550.435,
+   "price": 549.19,
    "entry": 541.23,
    "highest": 551.67,
    "line": 524.09,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 1.7,
-   "day_pct": 0.67,
-   "to_line_pct": 5.03
-  },
-  {
-   "symbol": "XEL",
-   "group": "safe",
-   "label": "Safe",
-   "reasons": [
-    "5 of 5 green, calm (\u00b11.1% a day)",
-    "+0.2% from the buy price"
-   ],
-   "price": 80.75,
-   "entry": 80.6,
-   "highest": 81.38,
-   "line": 76.57,
-   "line_pct": 5.0,
-   "take_profit_pct": null,
-   "hourly_move_pct": null,
-   "plpc": 0.19,
-   "day_pct": -0.04,
-   "to_line_pct": 5.46
+   "plpc": 1.47,
+   "day_pct": 0.45,
+   "to_line_pct": 4.79
   }
  ],
  "counts": {
-  "safe": 4,
-  "low": 6,
+  "safe": 3,
+  "low": 7,
   "high": 2
  },
  "error": null,
@@ -252,7 +251,7 @@
   "REGN": 984.4393,
   "ROP": 484.93,
   "CHYM": 34.92,
-  "DIS": 130.615,
+  "DIS": 130.85,
   "MSI": 551.67,
   "EXC": 46.1,
   "LIN": 532.2825,
