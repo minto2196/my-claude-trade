@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T16:20:51+00:00",
- "next_check": "2026-12-01T17:20:51+00:00",
+ "generated_at": "2026-12-01T17:21:38+00:00",
+ "next_check": "2026-12-01T18:21:38+00:00",
  "overall": "alert",
  "supervisors": [
   {
@@ -33,7 +33,7 @@
     },
     {
      "status": "ok",
-     "text": "92% of stocks pass 'data is real'."
+     "text": "93% of stocks pass 'data is real'."
     },
     {
      "status": "ok",
@@ -44,7 +44,7 @@
   {
    "name": "Trade watch",
    "role": "Auto-trader rules, positions and orders",
-   "status": "alert",
+   "status": "ok",
    "checks": [
     {
      "status": "ok",
@@ -53,10 +53,6 @@
     {
      "status": "ok",
      "text": "Master switch ON: the 6-month replay returned 13.82% (S&P 500 -3.41%), max drop 3.19%."
-    },
-    {
-     "status": "alert",
-     "text": "Cash is negative: the account is using margin."
     },
     {
      "status": "ok",
@@ -75,7 +71,7 @@
    "checks": [
     {
      "status": "ok",
-     "text": "Journal complete: 1096 order(s) recorded."
+     "text": "Journal complete: 1097 order(s) recorded."
     },
     {
      "status": "ok",
@@ -83,7 +79,7 @@
     },
     {
      "status": "ok",
-     "text": "Repository storage 16.1 MB of 1 GB."
+     "text": "Repository storage 16.2 MB of 1 GB."
     }
    ]
   },
@@ -94,11 +90,11 @@
    "checks": [
     {
      "status": "alert",
-     "text": "3 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/46686681567"
+     "text": "4 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/46691099253"
     },
     {
      "status": "ok",
-     "text": "Every-minute watchdog alive: 110 checks today, last saved 2 min ago."
+     "text": "Every-minute watchdog alive: 165 checks today, last saved 8 min ago."
     }
    ]
   }
@@ -106,13 +102,8 @@
  "comments": [
   {
    "level": "alert",
-   "supervisor": "Trade watch",
-   "text": "Cash is negative: the account is using margin."
-  },
-  {
-   "level": "alert",
    "supervisor": "Schedule watch",
-   "text": "3 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/46686681567"
+   "text": "4 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/46691099253"
   }
  ]
 }
