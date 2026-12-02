@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T15:20:56+00:00",
- "next_check": "2026-12-02T16:20:56+00:00",
+ "generated_at": "2026-12-02T16:20:49+00:00",
+ "next_check": "2026-12-02T17:20:49+00:00",
  "overall": "alert",
  "supervisors": [
   {
@@ -25,7 +25,7 @@
    "checks": [
     {
      "status": "ok",
-     "text": "Agent ran 1 min ago."
+     "text": "Agent ran 0 min ago."
     },
     {
      "status": "ok",
@@ -90,11 +90,11 @@
    "checks": [
     {
      "status": "alert",
-     "text": "1 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/46911055069"
+     "text": "2 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/46921056711"
     },
     {
      "status": "ok",
-     "text": "Every-minute watchdog alive: 43 checks today, last saved 9 min ago."
+     "text": "Every-minute watchdog alive: 109 checks today, last saved 3 min ago."
     }
    ]
   }
@@ -103,7 +103,7 @@
   {
    "level": "alert",
    "supervisor": "Schedule watch",
-   "text": "1 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/46911055069"
+   "text": "2 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/46921056711"
   }
  ]
 }
