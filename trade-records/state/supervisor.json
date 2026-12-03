@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T19:02:51+00:00",
- "next_check": "2026-12-03T20:02:51+00:00",
+ "generated_at": "2026-12-03T19:58:41+00:00",
+ "next_check": "2026-12-03T20:58:41+00:00",
  "overall": "alert",
  "supervisors": [
   {
@@ -14,7 +14,7 @@
     },
     {
      "status": "ok",
-     "text": "Portfolio snapshot is fresh (1 min old)."
+     "text": "Portfolio snapshot is fresh (0 min old)."
     }
    ]
   },
@@ -25,7 +25,7 @@
    "checks": [
     {
      "status": "ok",
-     "text": "Agent ran 1 min ago."
+     "text": "Agent ran 0 min ago."
     },
     {
      "status": "ok",
@@ -59,12 +59,12 @@
      "text": "21 order(s) rejected in the last 24 h, e.g. CGON: "
     },
     {
-     "status": "warn",
-     "text": "No Alpaca stop order (\u22125%) on: MCK. The next auto-trader run should place it."
+     "status": "ok",
+     "text": "Alpaca stop orders at \u22125% protect 12 position(s)."
     },
     {
      "status": "ok",
-     "text": "12 position(s), 11 open order(s), no stop-loss missed."
+     "text": "12 position(s), 12 open order(s), no stop-loss missed."
     }
    ]
   },
@@ -83,7 +83,7 @@
     },
     {
      "status": "ok",
-     "text": "Repository storage 16.4 MB of 1 GB."
+     "text": "Repository storage 16.5 MB of 1 GB."
     }
    ]
   },
@@ -94,11 +94,11 @@
    "checks": [
     {
      "status": "alert",
-     "text": "7 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/47179552932"
+     "text": "5 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/47188620858"
     },
     {
      "status": "ok",
-     "text": "Every-minute watchdog alive: 264 checks today, last saved 10 min ago."
+     "text": "Every-minute watchdog alive: 319 checks today, last saved 11 min ago."
     }
    ]
   }
@@ -110,14 +110,9 @@
    "text": "21 order(s) rejected in the last 24 h, e.g. CGON: "
   },
   {
-   "level": "warn",
-   "supervisor": "Trade watch",
-   "text": "No Alpaca stop order (\u22125%) on: MCK. The next auto-trader run should place it."
-  },
-  {
    "level": "alert",
    "supervisor": "Schedule watch",
-   "text": "7 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/47179552932"
+   "text": "5 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/47188620858"
   }
  ]
 }
