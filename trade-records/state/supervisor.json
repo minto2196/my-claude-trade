@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T19:58:41+00:00",
- "next_check": "2026-12-03T20:58:41+00:00",
+ "generated_at": "2026-12-03T20:57:54+00:00",
+ "next_check": "2026-12-03T21:57:54+00:00",
  "overall": "alert",
  "supervisors": [
   {
@@ -14,7 +14,7 @@
     },
     {
      "status": "ok",
-     "text": "Portfolio snapshot is fresh (0 min old)."
+     "text": "Portfolio snapshot is fresh (1 min old)."
     }
    ]
   },
@@ -29,7 +29,7 @@
     },
     {
      "status": "ok",
-     "text": "Funnel normal: 13,209 \u2192 5,000 \u2192 500 \u2192 20 buy-ready (4+/5 green)."
+     "text": "Funnel normal: 13,209 \u2192 5,000 \u2192 500 \u2192 21 buy-ready (4+/5 green)."
     },
     {
      "status": "ok",
@@ -94,11 +94,11 @@
    "checks": [
     {
      "status": "alert",
-     "text": "5 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/47188620858"
+     "text": "8 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/47200357744"
     },
     {
-     "status": "ok",
-     "text": "Every-minute watchdog alive: 319 checks today, last saved 11 min ago."
+     "status": "alert",
+     "text": "The every-minute watchdog hasn't reported for 52 minutes while the market is open. Held stocks are only checked every 5 minutes."
     }
    ]
   }
@@ -112,7 +112,12 @@
   {
    "level": "alert",
    "supervisor": "Schedule watch",
-   "text": "5 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/47188620858"
+   "text": "8 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/47200357744"
+  },
+  {
+   "level": "alert",
+   "supervisor": "Schedule watch",
+   "text": "The every-minute watchdog hasn't reported for 52 minutes while the market is open. Held stocks are only checked every 5 minutes."
   }
  ]
 }
