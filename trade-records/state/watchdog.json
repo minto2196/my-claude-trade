@@ -8,33 +8,32 @@
   "low": 0.7,
   "high": 0.7
  },
- "checks": 163,
+ "checks": 174,
  "actions_today": [],
  "state": "watching",
  "next_open": "2026-12-04T14:30:00+00:00",
- "generated_at": "2026-12-04T17:12:01+00:00",
+ "generated_at": "2026-12-04T17:23:01+00:00",
  "style": "swing",
  "style_why": "the last 20 scalp trades lost $837.92, so the bot holds for days instead",
- "minutes_to_close": 228,
+ "minutes_to_close": 217,
  "groups": [
   {
    "symbol": "CHYM",
    "group": "low",
    "label": "Low risk",
    "reasons": [
-    "swings \u00b12.7% a day",
-    "down 1.0% today"
+    "swings \u00b12.7% a day"
    ],
-   "price": 35.14,
+   "price": 35.36,
    "entry": 33.75,
    "highest": 36.23,
    "line": 34.42,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 4.12,
-   "day_pct": -1.04,
-   "to_line_pct": 2.09
+   "plpc": 4.77,
+   "day_pct": -0.42,
+   "to_line_pct": 2.73
   },
   {
    "symbol": "CME",
@@ -44,16 +43,16 @@
     "4 of 5 green",
     "-0.2% from the buy price"
    ],
-   "price": 319.75,
+   "price": 319.83,
    "entry": 320.51,
    "highest": 323.345,
    "line": 304.48,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": -0.24,
-   "day_pct": 0.84,
-   "to_line_pct": 5.02
+   "plpc": -0.21,
+   "day_pct": 0.87,
+   "to_line_pct": 5.04
   },
   {
    "symbol": "DIS",
@@ -62,16 +61,16 @@
    "reasons": [
     "4 of 5 green"
    ],
-   "price": 130.665,
+   "price": 130.775,
    "entry": 127.46,
    "highest": 131.55,
    "line": 124.97,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 2.51,
-   "day_pct": 0.55,
-   "to_line_pct": 4.56
+   "plpc": 2.6,
+   "day_pct": 0.64,
+   "to_line_pct": 4.65
   },
   {
    "symbol": "MSI",
@@ -80,16 +79,16 @@
    "reasons": [
     "4 of 5 green"
    ],
-   "price": 570.015,
+   "price": 570.135,
    "entry": 541.23,
    "highest": 574.52,
    "line": 545.79,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 5.32,
-   "day_pct": 0.77,
-   "to_line_pct": 4.44
+   "plpc": 5.34,
+   "day_pct": 0.79,
+   "to_line_pct": 4.46
   },
   {
    "symbol": "REGN",
@@ -99,16 +98,16 @@
     "4 of 5 green",
     "swings \u00b12.6% a day"
    ],
-   "price": 1019.4775,
+   "price": 1020.995,
    "entry": 970.63,
    "highest": 1022.49,
    "line": 971.37,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 5.03,
-   "day_pct": 1.81,
-   "to_line_pct": 4.95
+   "plpc": 5.19,
+   "day_pct": 1.96,
+   "to_line_pct": 5.11
   },
   {
    "symbol": "ROP",
@@ -117,16 +116,16 @@
    "reasons": [
     "4 of 5 green"
    ],
-   "price": 496.895,
+   "price": 497.21,
    "entry": 480.13,
    "highest": 503.75,
    "line": 478.56,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 3.49,
-   "day_pct": 2.35,
-   "to_line_pct": 3.83
+   "plpc": 3.56,
+   "day_pct": 2.41,
+   "to_line_pct": 3.9
   },
   {
    "symbol": "CBOE",
@@ -134,18 +133,18 @@
    "label": "Safe",
    "reasons": [
     "5 of 5 green, calm (\u00b12.4% a day)",
-    "+4.5% from the buy price"
+    "+4.8% from the buy price"
    ],
-   "price": 371.76,
+   "price": 373.08,
    "entry": 355.84,
    "highest": 376.74,
    "line": 357.9,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 4.47,
-   "day_pct": 0.55,
-   "to_line_pct": 3.87
+   "plpc": 4.84,
+   "day_pct": 0.91,
+   "to_line_pct": 4.24
   },
   {
    "symbol": "EXC",
@@ -153,18 +152,18 @@
    "label": "Safe",
    "reasons": [
     "5 of 5 green, calm (\u00b11.2% a day)",
-    "+0.6% from the buy price"
+    "+0.7% from the buy price"
    ],
-   "price": 46.14,
+   "price": 46.17,
    "entry": 45.86,
    "highest": 46.46,
    "line": 44.14,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 0.61,
-   "day_pct": -0.26,
-   "to_line_pct": 4.53
+   "plpc": 0.68,
+   "day_pct": -0.19,
+   "to_line_pct": 4.6
   },
   {
    "symbol": "LIN",
@@ -172,18 +171,18 @@
    "label": "Safe",
    "reasons": [
     "5 of 5 green, calm (\u00b11.0% a day)",
-    "+0.2% from the buy price"
+    "+0.0% from the buy price"
    ],
-   "price": 530.6,
+   "price": 529.79,
    "entry": 529.61,
    "highest": 532.9,
    "line": 503.13,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 0.19,
-   "day_pct": 0.47,
-   "to_line_pct": 5.46
+   "plpc": 0.03,
+   "day_pct": 0.31,
+   "to_line_pct": 5.3
   },
   {
    "symbol": "RPRX",
@@ -191,18 +190,18 @@
    "label": "Safe",
    "reasons": [
     "5 of 5 green, calm (\u00b11.3% a day)",
-    "+0.2% from the buy price"
+    "+0.1% from the buy price"
    ],
-   "price": 73.51,
+   "price": 73.43,
    "entry": 73.37,
    "highest": 73.85,
    "line": 69.7,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 0.19,
-   "day_pct": 1.67,
-   "to_line_pct": 5.47
+   "plpc": 0.08,
+   "day_pct": 1.56,
+   "to_line_pct": 5.35
   },
   {
    "symbol": "SO",
@@ -210,18 +209,18 @@
    "label": "Safe",
    "reasons": [
     "5 of 5 green, calm (\u00b11.1% a day)",
-    "+1.9% from the buy price"
+    "+2.0% from the buy price"
    ],
-   "price": 96.08,
+   "price": 96.105,
    "entry": 94.26,
    "highest": 96.925,
    "line": 92.08,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 1.93,
-   "day_pct": -0.07,
-   "to_line_pct": 4.34
+   "plpc": 1.96,
+   "day_pct": -0.05,
+   "to_line_pct": 4.37
   },
   {
    "symbol": "XEL",
@@ -229,18 +228,18 @@
    "label": "Safe",
    "reasons": [
     "5 of 5 green, calm (\u00b11.1% a day)",
-    "+1.7% from the buy price"
+    "+1.6% from the buy price"
    ],
-   "price": 81.99,
+   "price": 81.905,
    "entry": 80.6,
    "highest": 82.765,
    "line": 78.63,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 1.72,
-   "day_pct": -0.51,
-   "to_line_pct": 4.27
+   "plpc": 1.62,
+   "day_pct": -0.61,
+   "to_line_pct": 4.17
   }
  ],
  "counts": {
