@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T15:49:51+00:00",
- "next_check": "2026-12-04T16:49:51+00:00",
+ "generated_at": "2026-12-04T16:44:52+00:00",
+ "next_check": "2026-12-04T17:44:52+00:00",
  "overall": "alert",
  "supervisors": [
   {
@@ -25,7 +25,7 @@
    "checks": [
     {
      "status": "ok",
-     "text": "Agent ran 0 min ago."
+     "text": "Agent ran 1 min ago."
     },
     {
      "status": "ok",
@@ -33,7 +33,7 @@
     },
     {
      "status": "ok",
-     "text": "90% of stocks pass 'data is real'."
+     "text": "89% of stocks pass 'data is real'."
     },
     {
      "status": "ok",
@@ -102,7 +102,7 @@
     },
     {
      "status": "ok",
-     "text": "Every-minute watchdog alive: 75 checks today, last saved 6 min ago."
+     "text": "Every-minute watchdog alive: 130 checks today, last saved 6 min ago."
     }
    ]
   }
