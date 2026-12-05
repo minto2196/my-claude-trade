@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-04T21:51:25+00:00",
- "next_check": "2026-12-04T22:51:25+00:00",
- "overall": "alert",
+ "generated_at": "2026-12-05T01:59:48+00:00",
+ "next_check": "2026-12-05T02:59:48+00:00",
+ "overall": "warn",
  "supervisors": [
   {
    "name": "Data watch",
@@ -29,7 +29,7 @@
     },
     {
      "status": "ok",
-     "text": "Funnel normal: 13,204 \u2192 5,000 \u2192 500 \u2192 26 buy-ready (4+/5 green)."
+     "text": "Funnel normal: 13,192 \u2192 5,000 \u2192 500 \u2192 26 buy-ready (4+/5 green)."
     },
     {
      "status": "ok",
@@ -86,11 +86,11 @@
   {
    "name": "Schedule watch",
    "role": "GitHub Actions runs and gaps",
-   "status": "alert",
+   "status": "ok",
    "checks": [
     {
-     "status": "alert",
-     "text": "4 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/47414419398"
+     "status": "ok",
+     "text": "1 run(s) in the last 3 hours, none failed."
     }
    ]
   }
@@ -100,11 +100,6 @@
    "level": "warn",
    "supervisor": "Trade watch",
    "text": "1 order(s) rejected in the last 24 h, e.g. REGN: POST /v2/orders -> HTTP 403: {\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"10.169920567\",\"held_for_orders\":\"10.169920"
-  },
-  {
-   "level": "alert",
-   "supervisor": "Schedule watch",
-   "text": "4 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/47414419398"
   }
  ]
 }
