@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T17:24:40+00:00",
- "next_check": "2026-12-07T18:24:40+00:00",
+ "generated_at": "2026-12-07T18:20:33+00:00",
+ "next_check": "2026-12-07T19:20:33+00:00",
  "overall": "alert",
  "supervisors": [
   {
@@ -29,11 +29,11 @@
     },
     {
      "status": "ok",
-     "text": "Funnel normal: 13,203 \u2192 5,000 \u2192 500 \u2192 27 buy-ready (4+/5 green)."
+     "text": "Funnel normal: 13,203 \u2192 5,000 \u2192 500 \u2192 29 buy-ready (4+/5 green)."
     },
     {
      "status": "ok",
-     "text": "92% of stocks pass 'data is real'."
+     "text": "93% of stocks pass 'data is real'."
     },
     {
      "status": "ok",
@@ -94,11 +94,11 @@
    "checks": [
     {
      "status": "alert",
-     "text": "8 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/47868453896"
+     "text": "8 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/47883085000"
     },
     {
      "status": "ok",
-     "text": "Every-minute watchdog alive: 174 checks today, last saved 2 min ago."
+     "text": "Every-minute watchdog alive: 218 checks today, last saved 14 min ago."
     }
    ]
   }
@@ -112,7 +112,7 @@
   {
    "level": "alert",
    "supervisor": "Schedule watch",
-   "text": "8 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/47868453896"
+   "text": "8 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/47883085000"
   }
  ]
 }
