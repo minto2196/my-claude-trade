@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T18:20:33+00:00",
- "next_check": "2026-12-07T19:20:33+00:00",
- "overall": "alert",
+ "generated_at": "2026-12-07T22:10:16+00:00",
+ "next_check": "2026-12-07T23:10:16+00:00",
+ "overall": "warn",
  "supervisors": [
   {
    "name": "Data watch",
@@ -29,11 +29,11 @@
     },
     {
      "status": "ok",
-     "text": "Funnel normal: 13,203 \u2192 5,000 \u2192 500 \u2192 29 buy-ready (4+/5 green)."
+     "text": "Funnel normal: 13,203 \u2192 5,000 \u2192 500 \u2192 27 buy-ready (4+/5 green)."
     },
     {
      "status": "ok",
-     "text": "93% of stocks pass 'data is real'."
+     "text": "91% of stocks pass 'data is real'."
     },
     {
      "status": "ok",
@@ -60,11 +60,7 @@
     },
     {
      "status": "ok",
-     "text": "Alpaca stop orders at \u22125% protect 12 position(s)."
-    },
-    {
-     "status": "ok",
-     "text": "12 position(s), 12 open order(s), no stop-loss missed."
+     "text": "12 position(s), 0 open order(s), no stop-loss missed."
     }
    ]
   },
@@ -90,15 +86,11 @@
   {
    "name": "Schedule watch",
    "role": "GitHub Actions runs and gaps",
-   "status": "alert",
+   "status": "ok",
    "checks": [
     {
-     "status": "alert",
-     "text": "8 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/47883085000"
-    },
-    {
      "status": "ok",
-     "text": "Every-minute watchdog alive: 218 checks today, last saved 14 min ago."
+     "text": "3 run(s) in the last 3 hours, none failed."
     }
    ]
   }
@@ -108,11 +100,6 @@
    "level": "warn",
    "supervisor": "Trade watch",
    "text": "2 order(s) rejected in the last 24 h, e.g. ROP: POST /v2/orders -> HTTP 403: {\"available\":\"0\",\"code\":40310000,\"existing_qty\":\"10.279747152\",\"held_for_orders\":\"10.279747"
-  },
-  {
-   "level": "alert",
-   "supervisor": "Schedule watch",
-   "text": "8 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/47883085000"
   }
  ]
 }
