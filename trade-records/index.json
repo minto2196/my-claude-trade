@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T15:42:46+00:00",
+ "generated_at": "2026-12-07T15:48:45+00:00",
  "branch": "main",
  "folder": "trade-records",
  "files": [
@@ -76,13 +76,11 @@
    "name": "2026-W48_2026-11-23.xlsx"
   }
  ],
- "size_bytes": 3399342,
+ "size_bytes": 3399361,
  "git_bytes": 0,
  "limit_bytes": 1073741824,
  "warning": null,
- "made_this_run": [
-  "excel/2026-W50_2026-12-07.xlsx"
- ],
+ "made_this_run": [],
  "removed_this_run": [],
  "journal_orders": 1134
 }
