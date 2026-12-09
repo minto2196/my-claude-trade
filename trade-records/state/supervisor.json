@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T04:16:55+00:00",
- "next_check": "2026-12-09T05:16:55+00:00",
+ "generated_at": "2026-12-09T18:11:46+00:00",
+ "next_check": "2026-12-09T19:11:46+00:00",
  "overall": "ok",
  "supervisors": [
   {
@@ -25,19 +25,19 @@
    "checks": [
     {
      "status": "ok",
-     "text": "Agent ran 1 min ago."
+     "text": "Agent ran 0 min ago."
     },
     {
      "status": "ok",
-     "text": "Funnel normal: 13,190 \u2192 5,000 \u2192 500 \u2192 27 buy-ready (4+/5 green)."
+     "text": "Funnel normal: 13,207 \u2192 5,000 \u2192 500 \u2192 27 buy-ready (4+/5 green)."
     },
     {
      "status": "ok",
-     "text": "88% of stocks pass 'data is real'."
+     "text": "90% of stocks pass 'data is real'."
     },
     {
      "status": "ok",
-     "text": "Time machine judged the shortlist: 181 of 501 have a green past."
+     "text": "Time machine judged the shortlist: 178 of 501 have a green past."
     }
    ]
   },
@@ -56,7 +56,11 @@
     },
     {
      "status": "ok",
-     "text": "12 position(s), 0 open order(s), no stop-loss missed."
+     "text": "Alpaca stop orders at \u22125% protect 12 position(s)."
+    },
+    {
+     "status": "ok",
+     "text": "12 position(s), 12 open order(s), no stop-loss missed."
     }
    ]
   },
@@ -67,7 +71,7 @@
    "checks": [
     {
      "status": "ok",
-     "text": "Journal complete: 1134 order(s) recorded."
+     "text": "Journal complete: 1138 order(s) recorded."
     },
     {
      "status": "ok",
@@ -75,7 +79,7 @@
     },
     {
      "status": "ok",
-     "text": "Repository storage 17.5 MB of 1 GB."
+     "text": "Repository storage 17.6 MB of 1 GB."
     }
    ]
   },
@@ -87,6 +91,10 @@
     {
      "status": "ok",
      "text": "1 run(s) in the last 3 hours, none failed."
+    },
+    {
+     "status": "ok",
+     "text": "Every-minute watchdog alive: 220 checks today, last saved 3 min ago."
     }
    ]
   }
