@@ -750,12 +750,14 @@ def run(agent, previous, backtest=None):
     except Exception:
         pass
     test_passed = bool(bt.get("buys_allowed")) and bt_age is not None and bt_age <= 10
-    out["master_switch"] = {"buys_allowed": test_passed or not SAFETY_ON or SCALP, "test_passed": test_passed,
+    # Scalp can't be replayed by the daily time machine, so with the safety switch on it gets no buys at all:
+    # only rules the 6-month replay actually tested may trade.
+    out["master_switch"] = {"buys_allowed": (test_passed and not SCALP) or not SAFETY_ON, "test_passed": test_passed,
                             "safety_switch": "on" if SAFETY_ON else "off", "setting": SAFETY_SETTING,
                             "total_return_pct": bt.get("total_return_pct"), "generated_at": bt.get("generated_at")}
-    if SCALP and SAFETY_ON and not test_passed:
-        out["notes"].append("Scalp style: the daily-price time machine can't judge minute trades, so it doesn't pause buying. "
-                            f"Guards instead: {SCALP_MAX_LOSSES} losses in a row or -{DAILY_LOSS_PCT:g}% today stops buying.")
+    if SCALP and SAFETY_ON:
+        out["notes"].append("Scalp style is untested by the time machine, so buying is paused. "
+                            "Set AUTOTRADE_STYLE=swing, or turn the safety switch off to scalp anyway.")
     if not SAFETY_ON and not test_passed:
         out["notes"].append(f"Safety switch OFF ({SAFETY_SETTING}): buying even though the 6-month replay returned "
                             f"{bt.get('total_return_pct')}%.")
