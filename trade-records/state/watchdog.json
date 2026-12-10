@@ -8,14 +8,14 @@
   "low": 5.0,
   "high": 5.0
  },
- "checks": 43,
+ "checks": 54,
  "actions_today": [],
  "state": "watching",
  "next_open": "2026-12-10T14:30:00+00:00",
- "generated_at": "2026-12-10T15:12:00+00:00",
+ "generated_at": "2026-12-10T15:23:00+00:00",
  "style": "swing",
  "style_why": null,
- "minutes_to_close": 348,
+ "minutes_to_close": 337,
  "groups": [
   {
    "symbol": "CHYM",
@@ -23,18 +23,18 @@
    "label": "High risk",
    "reasons": [
     "only 3 of 5 green",
-    "down 2.3% today"
+    "down 2.9% today"
    ],
-   "price": 35.91,
+   "price": 35.69,
    "entry": 33.75,
    "highest": 36.535,
    "line": 34.71,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 6.4,
-   "day_pct": -2.26,
-   "to_line_pct": 3.46
+   "plpc": 5.75,
+   "day_pct": -2.86,
+   "to_line_pct": 2.82
   },
   {
    "symbol": "DIS",
@@ -43,16 +43,16 @@
    "reasons": [
     "only 3 of 5 green"
    ],
-   "price": 132.18,
+   "price": 132.13,
    "entry": 127.46,
    "highest": 133.32,
    "line": 126.65,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 3.7,
-   "day_pct": -0.74,
-   "to_line_pct": 4.37
+   "plpc": 3.66,
+   "day_pct": -0.78,
+   "to_line_pct": 4.33
   },
   {
    "symbol": "EXC",
@@ -61,16 +61,16 @@
    "reasons": [
     "only 3 of 5 green"
    ],
-   "price": 44.755,
+   "price": 44.71,
    "entry": 45.86,
    "highest": 46.46,
    "line": 44.14,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": -2.41,
-   "day_pct": -0.9,
-   "to_line_pct": 1.39
+   "plpc": -2.51,
+   "day_pct": -1.0,
+   "to_line_pct": 1.29
   },
   {
    "symbol": "LIN",
@@ -79,16 +79,16 @@
    "reasons": [
     "only 3 of 5 green"
    ],
-   "price": 512.01,
+   "price": 511.05,
    "entry": 529.61,
    "highest": 532.395,
    "line": 503.13,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": -3.32,
-   "day_pct": -1.53,
-   "to_line_pct": 1.76
+   "plpc": -3.5,
+   "day_pct": -1.71,
+   "to_line_pct": 1.57
   },
   {
    "symbol": "REGN",
@@ -97,16 +97,16 @@
    "reasons": [
     "only 3 of 5 green"
    ],
-   "price": 1044.25,
+   "price": 1043.675,
    "entry": 970.63,
    "highest": 1057.11,
    "line": 1004.25,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 7.58,
-   "day_pct": -0.74,
-   "to_line_pct": 3.98
+   "plpc": 7.53,
+   "day_pct": -0.79,
+   "to_line_pct": 3.93
   },
   {
    "symbol": "CBOE",
@@ -116,16 +116,16 @@
     "4 of 5 green",
     "down 1.4% today"
    ],
-   "price": 378.63,
+   "price": 378.4,
    "entry": 355.84,
    "highest": 386.475,
    "line": 367.15,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 6.4,
-   "day_pct": -1.35,
-   "to_line_pct": 3.13
+   "plpc": 6.34,
+   "day_pct": -1.41,
+   "to_line_pct": 3.06
   },
   {
    "symbol": "CME",
@@ -134,7 +134,7 @@
    "reasons": [
     "4 of 5 green"
    ],
-   "price": 321.83,
+   "price": 321.81,
    "entry": 320.51,
    "highest": 324.25,
    "line": 308.04,
@@ -142,44 +142,45 @@
    "take_profit_pct": null,
    "hourly_move_pct": null,
    "plpc": 0.41,
-   "day_pct": -0.47,
-   "to_line_pct": 4.48
+   "day_pct": -0.48,
+   "to_line_pct": 4.47
   },
   {
    "symbol": "ICE",
    "group": "low",
    "label": "Low risk",
    "reasons": [
-    "4 of 5 green"
+    "4 of 5 green",
+    "down 1.0% today"
    ],
-   "price": 182.455,
+   "price": 182.18,
    "entry": 178.76,
    "highest": 183.725,
    "line": 174.54,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 2.07,
-   "day_pct": -0.89,
-   "to_line_pct": 4.53
+   "plpc": 1.91,
+   "day_pct": -1.04,
+   "to_line_pct": 4.38
   },
   {
    "symbol": "RPRX",
    "group": "low",
    "label": "Low risk",
    "reasons": [
-    "-3.0% from the buy price"
+    "-2.6% from the buy price"
    ],
-   "price": 71.17,
+   "price": 71.44,
    "entry": 73.37,
    "highest": 73.78,
    "line": 69.7,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": -3.0,
-   "day_pct": -0.73,
-   "to_line_pct": 2.11
+   "plpc": -2.63,
+   "day_pct": -0.35,
+   "to_line_pct": 2.5
   },
   {
    "symbol": "SO",
@@ -188,16 +189,16 @@
    "reasons": [
     "-0.5% from the buy price"
    ],
-   "price": 93.78,
+   "price": 93.82,
    "entry": 94.26,
    "highest": 96.91,
    "line": 92.06,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": -0.51,
-   "day_pct": -0.8,
-   "to_line_pct": 1.87
+   "plpc": -0.47,
+   "day_pct": -0.76,
+   "to_line_pct": 1.91
   }
  ],
  "counts": {
