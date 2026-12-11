@@ -8,14 +8,14 @@
   "low": 5.0,
   "high": 5.0
  },
- "checks": 275,
+ "checks": 286,
  "actions_today": [],
  "state": "watching",
  "next_open": "2026-12-11T14:30:00+00:00",
- "generated_at": "2026-12-11T19:04:01+00:00",
+ "generated_at": "2026-12-11T19:15:01+00:00",
  "style": "swing",
  "style_why": null,
- "minutes_to_close": 116,
+ "minutes_to_close": 105,
  "groups": [
   {
    "symbol": "DIS",
@@ -24,16 +24,16 @@
    "reasons": [
     "only 3 of 5 green"
    ],
-   "price": 131.88,
+   "price": 132.13,
    "entry": 127.46,
    "highest": 133.68,
    "line": 127.0,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 3.47,
-   "day_pct": -0.4,
-   "to_line_pct": 3.84
+   "plpc": 3.66,
+   "day_pct": -0.21,
+   "to_line_pct": 4.04
   },
   {
    "symbol": "ICE",
@@ -43,16 +43,16 @@
     "a red check: organic",
     "only 3 of 5 green"
    ],
-   "price": 180.43,
+   "price": 180.5037,
    "entry": 178.76,
    "highest": 183.675,
    "line": 174.49,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 0.93,
-   "day_pct": -0.37,
-   "to_line_pct": 3.4
+   "plpc": 0.98,
+   "day_pct": -0.33,
+   "to_line_pct": 3.45
   },
   {
    "symbol": "LIN",
@@ -61,16 +61,16 @@
    "reasons": [
     "only 3 of 5 green"
    ],
-   "price": 509.8,
+   "price": 509.0,
    "entry": 529.61,
    "highest": 532.395,
    "line": 503.13,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": -3.74,
-   "day_pct": 0.36,
-   "to_line_pct": 1.33
+   "plpc": -3.89,
+   "day_pct": 0.2,
+   "to_line_pct": 1.17
   },
   {
    "symbol": "CME",
@@ -78,19 +78,19 @@
    "label": "Low risk",
    "reasons": [
     "4 of 5 green",
-    "-1.5% from the buy price",
-    "down 1.4% today"
+    "-1.6% from the buy price",
+    "down 1.6% today"
    ],
-   "price": 315.83,
+   "price": 315.23,
    "entry": 320.51,
    "highest": 324.25,
    "line": 308.04,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": -1.46,
-   "day_pct": -1.44,
-   "to_line_pct": 2.53
+   "plpc": -1.65,
+   "day_pct": -1.62,
+   "to_line_pct": 2.33
   },
   {
    "symbol": "REGN",
@@ -100,34 +100,34 @@
     "4 of 5 green",
     "swings \u00b12.5% a day"
    ],
-   "price": 1044.93,
+   "price": 1043.36,
    "entry": 970.63,
    "highest": 1057.11,
    "line": 1004.25,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 7.65,
-   "day_pct": 0.9,
-   "to_line_pct": 4.05
+   "plpc": 7.49,
+   "day_pct": 0.75,
+   "to_line_pct": 3.89
   },
   {
    "symbol": "RPRX",
    "group": "low",
    "label": "Low risk",
    "reasons": [
-    "-4.3% from the buy price"
+    "-4.6% from the buy price"
    ],
-   "price": 70.25,
+   "price": 69.9804,
    "entry": 73.37,
    "highest": 73.78,
    "line": 69.7,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": -4.25,
-   "day_pct": -0.41,
-   "to_line_pct": 0.79
+   "plpc": -4.62,
+   "day_pct": -0.79,
+   "to_line_pct": 0.4
   },
   {
    "symbol": "SO",
@@ -135,18 +135,18 @@
    "label": "Low risk",
    "reasons": [
     "4 of 5 green",
-    "-1.1% from the buy price"
+    "-1.2% from the buy price"
    ],
-   "price": 93.2079,
+   "price": 93.14,
    "entry": 94.26,
    "highest": 96.91,
    "line": 92.06,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": -1.12,
-   "day_pct": -0.77,
-   "to_line_pct": 1.25
+   "plpc": -1.19,
+   "day_pct": -0.84,
+   "to_line_pct": 1.17
   },
   {
    "symbol": "CBOE",
@@ -154,18 +154,18 @@
    "label": "Safe",
    "reasons": [
     "5 of 5 green, calm (\u00b12.3% a day)",
-    "+4.6% from the buy price"
+    "+4.4% from the buy price"
    ],
-   "price": 372.13,
+   "price": 371.67,
    "entry": 355.84,
    "highest": 386.475,
    "line": 367.15,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 4.58,
-   "day_pct": -0.39,
-   "to_line_pct": 1.36
+   "plpc": 4.45,
+   "day_pct": -0.51,
+   "to_line_pct": 1.23
   }
  ],
  "counts": {
