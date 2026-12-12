@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-12T07:57:41+00:00",
- "next_check": "2026-12-12T08:57:41+00:00",
- "overall": "warn",
+ "generated_at": "2026-12-12T10:15:19+00:00",
+ "next_check": "2026-12-12T11:15:19+00:00",
+ "overall": "alert",
  "supervisors": [
   {
    "name": "Data watch",
@@ -52,7 +52,7 @@
     },
     {
      "status": "warn",
-     "text": "Master switch OFF: the 6-month replay returned -3.52%. Buying is paused, exits still run."
+     "text": "Master switch OFF: the 6-month replay returned -13.19%. Buying is paused, exits still run."
     },
     {
      "status": "ok",
@@ -82,11 +82,11 @@
   {
    "name": "Schedule watch",
    "role": "GitHub Actions runs and gaps",
-   "status": "ok",
+   "status": "alert",
    "checks": [
     {
-     "status": "ok",
-     "text": "1 run(s) in the last 3 hours, none failed."
+     "status": "alert",
+     "text": "1 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/48949610221"
     }
    ]
   }
@@ -95,7 +95,12 @@
   {
    "level": "warn",
    "supervisor": "Trade watch",
-   "text": "Master switch OFF: the 6-month replay returned -3.52%. Buying is paused, exits still run."
+   "text": "Master switch OFF: the 6-month replay returned -13.19%. Buying is paused, exits still run."
+  },
+  {
+   "level": "alert",
+   "supervisor": "Schedule watch",
+   "text": "1 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/48949610221"
   }
  ]
 }
