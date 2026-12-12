@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T15:51:50+00:00",
+ "generated_at": "2026-12-12T07:57:41+00:00",
  "branch": "main",
  "folder": "trade-records",
  "files": [
@@ -60,7 +60,7 @@
   {
    "path": "excel/2026-W50_2026-12-07.xlsx",
    "kind": "weekly_excel",
-   "bytes": 20180,
+   "bytes": 21023,
    "name": "2026-W50_2026-12-07.xlsx"
   },
   {
@@ -76,7 +76,7 @@
    "name": "2026-W48_2026-11-23.xlsx"
   }
  ],
- "size_bytes": 3407737,
+ "size_bytes": 3372108,
  "git_bytes": 0,
  "limit_bytes": 1073741824,
  "warning": null,
@@ -84,5 +84,5 @@
   "excel/2026-W50_2026-12-07.xlsx"
  ],
  "removed_this_run": [],
- "journal_orders": 1142
+ "journal_orders": 1144
 }
