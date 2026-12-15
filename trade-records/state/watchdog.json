@@ -1,6 +1,6 @@
 {
- "started_at": "2026-12-15T02:45:55+00:00",
- "day": "2026-12-14",
+ "started_at": "2026-12-15T08:31:11+00:00",
+ "day": "2026-12-15",
  "mode": "on",
  "paper": true,
  "line_pct": {
@@ -9,17 +9,8 @@
   "high": 5.0
  },
  "checks": 0,
- "actions_today": [
-  {
-   "time": "2026-12-14T14:32:01+00:00",
-   "symbol": "LIN",
-   "side": "sell",
-   "qty": "3.722196522",
-   "reason": "High risk: price $502.27 reached its sell line $503.13 (5% under the high $532.39), -5.2%",
-   "status": "pending_new"
-  }
- ],
+ "actions_today": [],
  "state": "sleeping",
  "next_open": "2026-12-15T14:30:00+00:00",
- "generated_at": "2026-12-15T02:45:55+00:00"
+ "generated_at": "2026-12-15T08:31:12+00:00"
 }
