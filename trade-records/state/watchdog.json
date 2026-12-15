@@ -8,14 +8,14 @@
   "low": 5.0,
   "high": 5.0
  },
- "checks": 231,
+ "checks": 242,
  "actions_today": [],
  "state": "watching",
  "next_open": "2026-12-15T14:30:00+00:00",
- "generated_at": "2026-12-15T18:20:12+00:00",
+ "generated_at": "2026-12-15T18:31:09+00:00",
  "style": "swing",
  "style_why": null,
- "minutes_to_close": 160,
+ "minutes_to_close": 149,
  "groups": [
   {
    "symbol": "CME",
@@ -25,14 +25,14 @@
     "4 of 5 green",
     "-2.3% from the buy price"
    ],
-   "price": 313.245,
+   "price": 313.255,
    "entry": 320.51,
    "highest": 324.25,
    "line": 308.04,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": -2.27,
+   "plpc": -2.26,
    "day_pct": -0.56,
    "to_line_pct": 1.69
   },
@@ -43,34 +43,34 @@
    "reasons": [
     "4 of 5 green"
    ],
-   "price": 131.16,
+   "price": 131.01,
    "entry": 127.46,
    "highest": 134.21,
    "line": 127.5,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 2.9,
-   "day_pct": -0.79,
-   "to_line_pct": 2.87
+   "plpc": 2.79,
+   "day_pct": -0.91,
+   "to_line_pct": 2.75
   },
   {
    "symbol": "ICE",
    "group": "low",
    "label": "Low risk",
    "reasons": [
-    "-1.3% from the buy price"
+    "-1.5% from the buy price"
    ],
-   "price": 176.43,
+   "price": 176.095,
    "entry": 178.76,
    "highest": 183.675,
    "line": 174.49,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": -1.3,
-   "day_pct": -0.56,
-   "to_line_pct": 1.11
+   "plpc": -1.49,
+   "day_pct": -0.75,
+   "to_line_pct": 0.92
   },
   {
    "symbol": "REGN",
@@ -79,18 +79,18 @@
    "reasons": [
     "4 of 5 green",
     "swings \u00b12.5% a day",
-    "down 1.5% today"
+    "down 1.7% today"
    ],
-   "price": 1019.17,
+   "price": 1016.835,
    "entry": 970.63,
    "highest": 1057.11,
    "line": 1004.25,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 5.0,
-   "day_pct": -1.48,
-   "to_line_pct": 1.49
+   "plpc": 4.76,
+   "day_pct": -1.7,
+   "to_line_pct": 1.25
   }
  ],
  "counts": {
