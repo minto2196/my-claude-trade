@@ -8,33 +8,51 @@
   "low": 5.0,
   "high": 5.0
  },
- "checks": 253,
+ "checks": 264,
  "actions_today": [],
  "state": "watching",
  "next_open": "2026-12-15T14:30:00+00:00",
- "generated_at": "2026-12-15T18:42:09+00:00",
+ "generated_at": "2026-12-15T18:53:09+00:00",
  "style": "swing",
  "style_why": null,
- "minutes_to_close": 138,
+ "minutes_to_close": 127,
  "groups": [
+  {
+   "symbol": "REGN",
+   "group": "high",
+   "label": "High risk",
+   "reasons": [
+    "down 2.1% today"
+   ],
+   "price": 1012.28,
+   "entry": 970.63,
+   "highest": 1057.11,
+   "line": 1004.25,
+   "line_pct": 5.0,
+   "take_profit_pct": null,
+   "hourly_move_pct": null,
+   "plpc": 4.29,
+   "day_pct": -2.15,
+   "to_line_pct": 0.8
+  },
   {
    "symbol": "CME",
    "group": "low",
    "label": "Low risk",
    "reasons": [
     "4 of 5 green",
-    "-2.3% from the buy price"
+    "-2.2% from the buy price"
    ],
-   "price": 313.23,
+   "price": 313.415,
    "entry": 320.51,
    "highest": 324.25,
    "line": 308.04,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": -2.27,
-   "day_pct": -0.56,
-   "to_line_pct": 1.68
+   "plpc": -2.21,
+   "day_pct": -0.51,
+   "to_line_pct": 1.74
   },
   {
    "symbol": "DIS",
@@ -43,60 +61,40 @@
    "reasons": [
     "4 of 5 green"
    ],
-   "price": 130.965,
+   "price": 130.93,
    "entry": 127.46,
    "highest": 134.21,
    "line": 127.5,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 2.75,
-   "day_pct": -0.94,
-   "to_line_pct": 2.72
+   "plpc": 2.72,
+   "day_pct": -0.97,
+   "to_line_pct": 2.69
   },
   {
    "symbol": "ICE",
    "group": "low",
    "label": "Low risk",
    "reasons": [
-    "-1.5% from the buy price"
+    "-1.6% from the buy price"
    ],
-   "price": 176.01,
+   "price": 175.91,
    "entry": 178.76,
    "highest": 183.675,
    "line": 174.49,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": -1.54,
-   "day_pct": -0.8,
-   "to_line_pct": 0.87
-  },
-  {
-   "symbol": "REGN",
-   "group": "low",
-   "label": "Low risk",
-   "reasons": [
-    "4 of 5 green",
-    "swings \u00b12.5% a day",
-    "down 1.9% today"
-   ],
-   "price": 1015.29,
-   "entry": 970.63,
-   "highest": 1057.11,
-   "line": 1004.25,
-   "line_pct": 5.0,
-   "take_profit_pct": null,
-   "hourly_move_pct": null,
-   "plpc": 4.6,
-   "day_pct": -1.85,
-   "to_line_pct": 1.1
+   "plpc": -1.59,
+   "day_pct": -0.86,
+   "to_line_pct": 0.81
   }
  ],
  "counts": {
   "safe": 0,
-  "low": 4,
-  "high": 0
+  "low": 3,
+  "high": 1
  },
  "error": null,
  "peaks": {
