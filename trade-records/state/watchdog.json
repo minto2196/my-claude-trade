@@ -8,14 +8,14 @@
   "low": 5.0,
   "high": 5.0
  },
- "checks": 121,
+ "checks": 132,
  "actions_today": [],
  "state": "watching",
  "next_open": "2026-12-15T14:30:00+00:00",
- "generated_at": "2026-12-15T16:30:14+00:00",
+ "generated_at": "2026-12-15T16:41:08+00:00",
  "style": "swing",
  "style_why": null,
- "minutes_to_close": 270,
+ "minutes_to_close": 259,
  "groups": [
   {
    "symbol": "CME",
@@ -23,19 +23,19 @@
    "label": "Low risk",
    "reasons": [
     "4 of 5 green",
-    "-2.8% from the buy price",
-    "down 1.1% today"
+    "-2.7% from the buy price",
+    "down 1.0% today"
    ],
-   "price": 311.42,
+   "price": 311.845,
    "entry": 320.51,
    "highest": 324.25,
    "line": 308.04,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": -2.84,
-   "day_pct": -1.14,
-   "to_line_pct": 1.1
+   "plpc": -2.7,
+   "day_pct": -1.0,
+   "to_line_pct": 1.24
   },
   {
    "symbol": "DIS",
@@ -43,37 +43,37 @@
    "label": "Low risk",
    "reasons": [
     "4 of 5 green",
-    "down 1.0% today"
+    "down 1.1% today"
    ],
-   "price": 130.84,
+   "price": 130.74,
    "entry": 127.46,
    "highest": 134.21,
    "line": 127.5,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 2.65,
-   "day_pct": -1.04,
-   "to_line_pct": 2.62
+   "plpc": 2.57,
+   "day_pct": -1.11,
+   "to_line_pct": 2.54
   },
   {
    "symbol": "ICE",
    "group": "low",
    "label": "Low risk",
    "reasons": [
-    "-1.8% from the buy price",
-    "down 1.1% today"
+    "-2.0% from the buy price",
+    "down 1.2% today"
    ],
-   "price": 175.48,
+   "price": 175.22,
    "entry": 178.76,
    "highest": 183.675,
    "line": 174.49,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": -1.83,
-   "day_pct": -1.1,
-   "to_line_pct": 0.57
+   "plpc": -1.98,
+   "day_pct": -1.25,
+   "to_line_pct": 0.42
   },
   {
    "symbol": "REGN",
@@ -83,16 +83,16 @@
     "4 of 5 green",
     "swings \u00b12.5% a day"
    ],
-   "price": 1027.98,
+   "price": 1024.14,
    "entry": 970.63,
    "highest": 1057.11,
    "line": 1004.25,
    "line_pct": 5.0,
    "take_profit_pct": null,
    "hourly_move_pct": null,
-   "plpc": 5.91,
-   "day_pct": -0.63,
-   "to_line_pct": 2.36
+   "plpc": 5.51,
+   "day_pct": -1.0,
+   "to_line_pct": 1.98
   }
  ],
  "counts": {
