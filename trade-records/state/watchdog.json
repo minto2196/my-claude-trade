@@ -8,9 +8,119 @@
   "low": 5.0,
   "high": 5.0
  },
- "checks": 0,
+ "checks": 11,
  "actions_today": [],
- "state": "sleeping",
+ "state": "watching",
  "next_open": "2026-12-15T14:30:00+00:00",
- "generated_at": "2026-12-15T14:16:23+00:00"
+ "generated_at": "2026-12-15T14:40:01+00:00",
+ "style": "swing",
+ "style_why": null,
+ "minutes_to_close": 380,
+ "groups": [
+  {
+   "symbol": "SO",
+   "group": "high",
+   "label": "High risk",
+   "reasons": [
+    "only 3 of 5 green"
+   ],
+   "price": 92.7,
+   "entry": 94.26,
+   "highest": 96.91,
+   "line": 92.06,
+   "line_pct": 5.0,
+   "take_profit_pct": null,
+   "hourly_move_pct": null,
+   "plpc": -1.65,
+   "day_pct": 0.33,
+   "to_line_pct": 0.7
+  },
+  {
+   "symbol": "CME",
+   "group": "low",
+   "label": "Low risk",
+   "reasons": [
+    "4 of 5 green",
+    "-2.1% from the buy price"
+   ],
+   "price": 313.926,
+   "entry": 320.51,
+   "highest": 324.25,
+   "line": 308.04,
+   "line_pct": 5.0,
+   "take_profit_pct": null,
+   "hourly_move_pct": null,
+   "plpc": -2.05,
+   "day_pct": -0.34,
+   "to_line_pct": 1.91
+  },
+  {
+   "symbol": "DIS",
+   "group": "low",
+   "label": "Low risk",
+   "reasons": [
+    "4 of 5 green"
+   ],
+   "price": 133.68,
+   "entry": 127.46,
+   "highest": 133.885,
+   "line": 127.19,
+   "line_pct": 5.0,
+   "take_profit_pct": null,
+   "hourly_move_pct": null,
+   "plpc": 4.88,
+   "day_pct": 1.11,
+   "to_line_pct": 5.1
+  },
+  {
+   "symbol": "ICE",
+   "group": "low",
+   "label": "Low risk",
+   "reasons": [
+    "-0.9% from the buy price"
+   ],
+   "price": 177.1,
+   "entry": 178.76,
+   "highest": 183.675,
+   "line": 174.49,
+   "line_pct": 5.0,
+   "take_profit_pct": null,
+   "hourly_move_pct": null,
+   "plpc": -0.93,
+   "day_pct": -0.19,
+   "to_line_pct": 1.5
+  },
+  {
+   "symbol": "REGN",
+   "group": "low",
+   "label": "Low risk",
+   "reasons": [
+    "4 of 5 green",
+    "swings \u00b12.5% a day"
+   ],
+   "price": 1031.06,
+   "entry": 970.63,
+   "highest": 1057.11,
+   "line": 1004.25,
+   "line_pct": 5.0,
+   "take_profit_pct": null,
+   "hourly_move_pct": null,
+   "plpc": 6.23,
+   "day_pct": -0.33,
+   "to_line_pct": 2.67
+  }
+ ],
+ "counts": {
+  "safe": 0,
+  "low": 4,
+  "high": 1
+ },
+ "error": null,
+ "peaks": {
+  "REGN": 1057.11,
+  "DIS": 133.885,
+  "SO": 96.91,
+  "CME": 324.25,
+  "ICE": 183.675
+ }
 }
