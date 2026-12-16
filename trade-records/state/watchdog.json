@@ -8,7 +8,7 @@
   "low": 5.0,
   "high": 5.0
  },
- "checks": 54,
+ "checks": 65,
  "actions_today": [
   {
    "time": "2026-12-16T14:31:09+00:00",
@@ -37,35 +37,15 @@
  ],
  "state": "watching",
  "next_open": "2026-12-16T14:30:00+00:00",
- "generated_at": "2026-12-16T15:24:00+00:00",
+ "generated_at": "2026-12-16T15:35:00+00:00",
  "error": null,
  "style": "swing",
  "style_why": null,
- "minutes_to_close": 336,
- "groups": [
-  {
-   "symbol": "CME",
-   "group": "low",
-   "label": "Low risk",
-   "reasons": [
-    "-3.7% from the buy price",
-    "down 1.4% today"
-   ],
-   "price": 308.65,
-   "entry": 320.51,
-   "highest": 324.25,
-   "line": 308.04,
-   "line_pct": 5.0,
-   "take_profit_pct": null,
-   "hourly_move_pct": null,
-   "plpc": -3.7,
-   "day_pct": -1.39,
-   "to_line_pct": 0.2
-  }
- ],
+ "minutes_to_close": 325,
+ "groups": [],
  "counts": {
   "safe": 0,
-  "low": 1,
+  "low": 0,
   "high": 0
  },
  "peaks": {
