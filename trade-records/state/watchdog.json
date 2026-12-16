@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-16T14:16:11+00:00",
+ "started_at": "2026-12-16T21:00:46+00:00",
  "day": "2026-12-16",
  "mode": "on",
  "paper": true,
@@ -8,7 +8,7 @@
   "low": 5.0,
   "high": 5.0
  },
- "checks": 336,
+ "checks": 0,
  "actions_today": [
   {
    "time": "2026-12-16T14:31:09+00:00",
@@ -35,25 +35,7 @@
    "status": "pending_new"
   }
  ],
- "state": "watching",
- "next_open": "2026-12-16T14:30:00+00:00",
- "generated_at": "2026-12-16T20:06:00+00:00",
- "error": null,
- "style": "swing",
- "style_why": null,
- "minutes_to_close": 54,
- "groups": [],
- "counts": {
-  "safe": 0,
-  "low": 0,
-  "high": 0
- },
- "peaks": {
-  "REGN": 1057.11,
-  "DIS": 133.46,
-  "SO": 96.91,
-  "CME": 324.25,
-  "ICE": 183.675
- },
- "ended_at": "2026-12-16T20:07:01+00:00"
+ "state": "sleeping",
+ "next_open": "2026-12-17T14:30:00+00:00",
+ "generated_at": "2026-12-16T21:00:47+00:00"
 }
