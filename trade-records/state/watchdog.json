@@ -8,7 +8,7 @@
   "low": 5.0,
   "high": 5.0
  },
- "checks": 175,
+ "checks": 186,
  "actions_today": [
   {
    "time": "2026-12-16T14:31:09+00:00",
@@ -37,11 +37,11 @@
  ],
  "state": "watching",
  "next_open": "2026-12-16T14:30:00+00:00",
- "generated_at": "2026-12-16T17:25:00+00:00",
+ "generated_at": "2026-12-16T17:36:00+00:00",
  "error": null,
  "style": "swing",
  "style_why": null,
- "minutes_to_close": 215,
+ "minutes_to_close": 204,
  "groups": [],
  "counts": {
   "safe": 0,
