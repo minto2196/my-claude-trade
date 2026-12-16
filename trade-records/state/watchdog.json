@@ -8,7 +8,7 @@
   "low": 5.0,
   "high": 5.0
  },
- "checks": 329,
+ "checks": 336,
  "actions_today": [
   {
    "time": "2026-12-16T14:31:09+00:00",
@@ -37,11 +37,11 @@
  ],
  "state": "watching",
  "next_open": "2026-12-16T14:30:00+00:00",
- "generated_at": "2026-12-16T19:59:00+00:00",
+ "generated_at": "2026-12-16T20:06:00+00:00",
  "error": null,
  "style": "swing",
  "style_why": null,
- "minutes_to_close": 61,
+ "minutes_to_close": 54,
  "groups": [],
  "counts": {
   "safe": 0,
@@ -54,5 +54,6 @@
   "SO": 96.91,
   "CME": 324.25,
   "ICE": 183.675
- }
+ },
+ "ended_at": "2026-12-16T20:07:01+00:00"
 }
