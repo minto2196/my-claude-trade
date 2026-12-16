@@ -8,9 +8,71 @@
   "low": 5.0,
   "high": 5.0
  },
- "checks": 0,
- "actions_today": [],
- "state": "sleeping",
+ "checks": 10,
+ "actions_today": [
+  {
+   "time": "2026-12-16T14:31:09+00:00",
+   "symbol": "DIS",
+   "side": "sell",
+   "qty": "19.32818139",
+   "reason": "High risk: price $124.95 reached its sell line $126.79 (5% under the high $133.46), -2.0%",
+   "status": "pending_new"
+  },
+  {
+   "time": "2026-12-16T14:31:10+00:00",
+   "symbol": "ICE",
+   "side": "sell",
+   "qty": "22.419473036",
+   "reason": "Low risk: price $173.20 reached its sell line $174.49 (5% under the high $183.68), -3.1%",
+   "status": "pending_new"
+  },
+  {
+   "time": "2026-12-16T14:33:01+00:00",
+   "symbol": "REGN",
+   "side": "sell",
+   "qty": "10.169920567",
+   "reason": "Low risk: price $1,003.41 reached its sell line $1,004.25 (5% under the high $1,057.11), +3.4%",
+   "status": "pending_new"
+  }
+ ],
+ "state": "watching",
  "next_open": "2026-12-16T14:30:00+00:00",
- "generated_at": "2026-12-16T14:16:11+00:00"
+ "generated_at": "2026-12-16T14:40:00+00:00",
+ "error": null,
+ "style": "swing",
+ "style_why": null,
+ "minutes_to_close": 380,
+ "groups": [
+  {
+   "symbol": "CME",
+   "group": "low",
+   "label": "Low risk",
+   "reasons": [
+    "-3.8% from the buy price",
+    "down 1.5% today"
+   ],
+   "price": 308.47,
+   "entry": 320.51,
+   "highest": 324.25,
+   "line": 308.04,
+   "line_pct": 5.0,
+   "take_profit_pct": null,
+   "hourly_move_pct": null,
+   "plpc": -3.76,
+   "day_pct": -1.45,
+   "to_line_pct": 0.14
+  }
+ ],
+ "counts": {
+  "safe": 0,
+  "low": 1,
+  "high": 0
+ },
+ "peaks": {
+  "REGN": 1057.11,
+  "DIS": 133.46,
+  "SO": 96.91,
+  "CME": 324.25,
+  "ICE": 183.675
+ }
 }
