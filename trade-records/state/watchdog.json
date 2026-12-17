@@ -1,6 +1,6 @@
 {
- "started_at": "2026-12-17T02:45:56+00:00",
- "day": "2026-12-16",
+ "started_at": "2026-12-17T08:31:06+00:00",
+ "day": "2026-12-17",
  "mode": "on",
  "paper": true,
  "line_pct": {
@@ -9,33 +9,8 @@
   "high": 5.0
  },
  "checks": 0,
- "actions_today": [
-  {
-   "time": "2026-12-16T14:31:09+00:00",
-   "symbol": "DIS",
-   "side": "sell",
-   "qty": "19.32818139",
-   "reason": "High risk: price $124.95 reached its sell line $126.79 (5% under the high $133.46), -2.0%",
-   "status": "pending_new"
-  },
-  {
-   "time": "2026-12-16T14:31:10+00:00",
-   "symbol": "ICE",
-   "side": "sell",
-   "qty": "22.419473036",
-   "reason": "Low risk: price $173.20 reached its sell line $174.49 (5% under the high $183.68), -3.1%",
-   "status": "pending_new"
-  },
-  {
-   "time": "2026-12-16T14:33:01+00:00",
-   "symbol": "REGN",
-   "side": "sell",
-   "qty": "10.169920567",
-   "reason": "Low risk: price $1,003.41 reached its sell line $1,004.25 (5% under the high $1,057.11), +3.4%",
-   "status": "pending_new"
-  }
- ],
+ "actions_today": [],
  "state": "sleeping",
  "next_open": "2026-12-17T14:30:00+00:00",
- "generated_at": "2026-12-17T02:45:56+00:00"
+ "generated_at": "2026-12-17T08:31:06+00:00"
 }
