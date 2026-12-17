@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T20:52:54+00:00",
- "next_check": "2026-12-17T21:52:54+00:00",
+ "generated_at": "2026-12-17T23:00:55+00:00",
+ "next_check": "2026-12-18T00:00:55+00:00",
  "overall": "alert",
  "supervisors": [
   {
@@ -29,11 +29,11 @@
     },
     {
      "status": "ok",
-     "text": "Funnel normal: 13,208 \u2192 5,000 \u2192 500 \u2192 10 buy-ready (4+/5 green)."
+     "text": "Funnel normal: 13,208 \u2192 5,000 \u2192 500 \u2192 12 buy-ready (4+/5 green)."
     },
     {
      "status": "ok",
-     "text": "92% of stocks pass 'data is real'."
+     "text": "88% of stocks pass 'data is real'."
     },
     {
      "status": "ok",
@@ -75,7 +75,7 @@
     },
     {
      "status": "ok",
-     "text": "Repository storage 18.0 MB of 1 GB."
+     "text": "Repository storage 3.3 MB of 1 GB."
     }
    ]
   },
@@ -85,12 +85,8 @@
    "status": "alert",
    "checks": [
     {
-     "status": "ok",
-     "text": "1 run(s) in the last 3 hours, none failed."
-    },
-    {
      "status": "alert",
-     "text": "The every-minute watchdog hasn't reported for 47 minutes while the market is open. Held stocks are only checked every 5 minutes."
+     "text": "This supervisor could not finish its check: URLError: <urlopen error timed out>"
     }
    ]
   }
@@ -104,7 +100,7 @@
   {
    "level": "alert",
    "supervisor": "Schedule watch",
-   "text": "The every-minute watchdog hasn't reported for 47 minutes while the market is open. Held stocks are only checked every 5 minutes."
+   "text": "This supervisor could not finish its check: URLError: <urlopen error timed out>"
   }
  ]
 }
