@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-17T14:16:20+00:00",
+ "started_at": "2026-12-17T21:00:48+00:00",
  "day": "2026-12-17",
  "mode": "on",
  "paper": true,
@@ -8,21 +8,9 @@
   "low": 5.0,
   "high": 5.0
  },
- "checks": 337,
+ "checks": 0,
  "actions_today": [],
- "state": "watching",
- "next_open": "2026-12-17T14:30:00+00:00",
- "generated_at": "2026-12-17T20:06:01+00:00",
- "style": "swing",
- "style_why": null,
- "minutes_to_close": 54,
- "groups": [],
- "counts": {
-  "safe": 0,
-  "low": 0,
-  "high": 0
- },
- "error": null,
- "peaks": {},
- "ended_at": "2026-12-17T20:07:02+00:00"
+ "state": "sleeping",
+ "next_open": "2026-12-18T14:30:00+00:00",
+ "generated_at": "2026-12-17T21:00:48+00:00"
 }
