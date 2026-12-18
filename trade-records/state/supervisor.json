@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-17T23:00:55+00:00",
- "next_check": "2026-12-18T00:00:55+00:00",
- "overall": "alert",
+ "generated_at": "2026-12-18T00:07:38+00:00",
+ "next_check": "2026-12-18T01:07:38+00:00",
+ "overall": "warn",
  "supervisors": [
   {
    "name": "Data watch",
@@ -14,7 +14,7 @@
     },
     {
      "status": "ok",
-     "text": "Portfolio snapshot is fresh (0 min old)."
+     "text": "Portfolio snapshot is fresh (1 min old)."
     }
    ]
   },
@@ -25,7 +25,7 @@
    "checks": [
     {
      "status": "ok",
-     "text": "Agent ran 0 min ago."
+     "text": "Agent ran 1 min ago."
     },
     {
      "status": "ok",
@@ -75,18 +75,18 @@
     },
     {
      "status": "ok",
-     "text": "Repository storage 3.3 MB of 1 GB."
+     "text": "Repository storage 18.0 MB of 1 GB."
     }
    ]
   },
   {
    "name": "Schedule watch",
    "role": "GitHub Actions runs and gaps",
-   "status": "alert",
+   "status": "ok",
    "checks": [
     {
-     "status": "alert",
-     "text": "This supervisor could not finish its check: URLError: <urlopen error timed out>"
+     "status": "ok",
+     "text": "2 run(s) in the last 3 hours, none failed, longest gap 69 min."
     }
    ]
   }
@@ -96,11 +96,6 @@
    "level": "warn",
    "supervisor": "Trade watch",
    "text": "Master switch OFF: the 6-month replay returned -13.19%. Buying is paused, exits still run."
-  },
-  {
-   "level": "alert",
-   "supervisor": "Schedule watch",
-   "text": "This supervisor could not finish its check: URLError: <urlopen error timed out>"
   }
  ]
 }
