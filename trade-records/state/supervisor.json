@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-18T20:55:03+00:00",
- "next_check": "2026-12-18T21:55:03+00:00",
- "overall": "alert",
+ "generated_at": "2026-12-18T22:59:08+00:00",
+ "next_check": "2026-12-18T23:59:08+00:00",
+ "overall": "warn",
  "supervisors": [
   {
    "name": "Data watch",
@@ -14,7 +14,7 @@
     },
     {
      "status": "ok",
-     "text": "Portfolio snapshot is fresh (1 min old)."
+     "text": "Portfolio snapshot is fresh (0 min old)."
     }
    ]
   },
@@ -25,7 +25,7 @@
    "checks": [
     {
      "status": "ok",
-     "text": "Agent ran 1 min ago."
+     "text": "Agent ran 0 min ago."
     },
     {
      "status": "ok",
@@ -82,15 +82,11 @@
   {
    "name": "Schedule watch",
    "role": "GitHub Actions runs and gaps",
-   "status": "alert",
+   "status": "ok",
    "checks": [
     {
      "status": "ok",
-     "text": "1 run(s) in the last 3 hours, none failed."
-    },
-    {
-     "status": "alert",
-     "text": "The every-minute watchdog hasn't reported for 49 minutes while the market is open. Held stocks are only checked every 5 minutes."
+     "text": "2 run(s) in the last 3 hours, none failed, longest gap 125 min."
     }
    ]
   }
@@ -100,11 +96,6 @@
    "level": "warn",
    "supervisor": "Trade watch",
    "text": "Master switch OFF: the 6-month replay returned -13.19%. Buying is paused, exits still run."
-  },
-  {
-   "level": "alert",
-   "supervisor": "Schedule watch",
-   "text": "The every-minute watchdog hasn't reported for 49 minutes while the market is open. Held stocks are only checked every 5 minutes."
   }
  ]
 }
