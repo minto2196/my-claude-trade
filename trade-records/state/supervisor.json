@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T05:03:08+00:00",
- "next_check": "2026-12-19T06:03:08+00:00",
+ "generated_at": "2026-12-19T10:41:22+00:00",
+ "next_check": "2026-12-19T11:41:22+00:00",
  "overall": "warn",
  "supervisors": [
   {
@@ -52,7 +52,7 @@
     },
     {
      "status": "warn",
-     "text": "Master switch OFF: the 6-month replay returned -13.19%. Buying is paused, exits still run."
+     "text": "Master switch OFF: the 6-month replay returned -10.26%. Buying is paused, exits still run."
     },
     {
      "status": "ok",
@@ -72,6 +72,10 @@
     {
      "status": "ok",
      "text": "This week's Excel journal exists."
+    },
+    {
+     "status": "ok",
+     "text": "This week's PDF report is filed."
     },
     {
      "status": "ok",
@@ -95,7 +99,7 @@
   {
    "level": "warn",
    "supervisor": "Trade watch",
-   "text": "Master switch OFF: the 6-month replay returned -13.19%. Buying is paused, exits still run."
+   "text": "Master switch OFF: the 6-month replay returned -10.26%. Buying is paused, exits still run."
   }
  ]
 }

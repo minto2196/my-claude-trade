@@ -1,8 +1,14 @@
 {
- "generated_at": "2026-12-19T05:03:08+00:00",
+ "generated_at": "2026-12-19T10:41:22+00:00",
  "branch": "main",
  "folder": "trade-records",
  "files": [
+  {
+   "path": "reports/2026/12-December/week-51_2026-12-14_to_2026-12-20.pdf",
+   "kind": "weekly_pdf",
+   "bytes": 5926,
+   "name": "week-51_2026-12-14_to_2026-12-20.pdf"
+  },
   {
    "path": "reports/2026/12-December/week-50_2026-12-07_to_2026-12-13.pdf",
    "kind": "weekly_pdf",
@@ -82,11 +88,13 @@
    "name": "2026-W49_2026-11-30.xlsx"
   }
  ],
- "size_bytes": 3417030,
+ "size_bytes": 3464314,
  "git_bytes": 0,
  "limit_bytes": 1073741824,
  "warning": null,
- "made_this_run": [],
+ "made_this_run": [
+  "reports/2026/12-December/week-51_2026-12-14_to_2026-12-20.pdf"
+ ],
  "removed_this_run": [],
  "journal_orders": 1152
 }
