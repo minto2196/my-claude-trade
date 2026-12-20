@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T20:42:16+00:00",
- "next_check": "2026-12-20T21:42:16+00:00",
+ "generated_at": "2026-12-20T23:55:03+00:00",
+ "next_check": "2026-12-21T00:55:03+00:00",
  "overall": "warn",
  "supervisors": [
   {
@@ -29,7 +29,7 @@
     },
     {
      "status": "ok",
-     "text": "Funnel normal: 13,199 \u2192 5,000 \u2192 500 \u2192 10 buy-ready (4+/5 green)."
+     "text": "Funnel normal: 13,199 \u2192 5,000 \u2192 500 \u2192 11 buy-ready (4+/5 green)."
     },
     {
      "status": "ok",
