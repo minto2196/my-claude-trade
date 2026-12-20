@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T06:30:46+00:00",
- "next_check": "2026-12-20T07:30:46+00:00",
+ "generated_at": "2026-12-20T12:47:48+00:00",
+ "next_check": "2026-12-20T13:47:48+00:00",
  "overall": "warn",
  "supervisors": [
   {
@@ -14,7 +14,7 @@
     },
     {
      "status": "ok",
-     "text": "Portfolio snapshot is fresh (1 min old)."
+     "text": "Portfolio snapshot is fresh (0 min old)."
     }
    ]
   },
@@ -25,7 +25,7 @@
    "checks": [
     {
      "status": "ok",
-     "text": "Agent ran 1 min ago."
+     "text": "Agent ran 0 min ago."
     },
     {
      "status": "ok",
@@ -79,7 +79,7 @@
     },
     {
      "status": "ok",
-     "text": "Repository storage 18.0 MB of 1 GB."
+     "text": "Repository storage 18.1 MB of 1 GB."
     }
    ]
   },
