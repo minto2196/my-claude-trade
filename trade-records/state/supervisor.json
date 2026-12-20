@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T22:21:16+00:00",
- "next_check": "2026-12-19T23:21:16+00:00",
+ "generated_at": "2026-12-20T01:13:40+00:00",
+ "next_check": "2026-12-20T02:13:40+00:00",
  "overall": "warn",
  "supervisors": [
   {
@@ -14,7 +14,7 @@
     },
     {
      "status": "ok",
-     "text": "Portfolio snapshot is fresh (1 min old)."
+     "text": "Portfolio snapshot is fresh (0 min old)."
     }
    ]
   },
@@ -90,7 +90,7 @@
    "checks": [
     {
      "status": "ok",
-     "text": "1 run(s) in the last 3 hours, none failed."
+     "text": "2 run(s) in the last 3 hours, none failed, longest gap 173 min."
     }
    ]
   }
