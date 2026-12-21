@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T23:55:03+00:00",
- "next_check": "2026-12-21T00:55:03+00:00",
+ "generated_at": "2026-12-21T04:17:23+00:00",
+ "next_check": "2026-12-21T05:17:23+00:00",
  "overall": "warn",
  "supervisors": [
   {
@@ -14,7 +14,7 @@
     },
     {
      "status": "ok",
-     "text": "Portfolio snapshot is fresh (0 min old)."
+     "text": "Portfolio snapshot is fresh (1 min old)."
     }
    ]
   },
@@ -25,7 +25,7 @@
    "checks": [
     {
      "status": "ok",
-     "text": "Agent ran 0 min ago."
+     "text": "Agent ran 1 min ago."
     },
     {
      "status": "ok",
@@ -33,7 +33,7 @@
     },
     {
      "status": "ok",
-     "text": "93% of stocks pass 'data is real'."
+     "text": "92% of stocks pass 'data is real'."
     },
     {
      "status": "ok",
@@ -63,19 +63,15 @@
   {
    "name": "Records watch",
    "role": "Journal, Excel and PDF reports, storage",
-   "status": "ok",
+   "status": "warn",
    "checks": [
     {
      "status": "ok",
      "text": "Journal complete: 1152 order(s) recorded."
     },
     {
-     "status": "ok",
-     "text": "This week's Excel journal exists."
-    },
-    {
-     "status": "ok",
-     "text": "This week's PDF report is filed."
+     "status": "warn",
+     "text": "This week's Excel journal hasn't been created yet."
     },
     {
      "status": "ok",
@@ -100,6 +96,11 @@
    "level": "warn",
    "supervisor": "Trade watch",
    "text": "Master switch OFF: the 6-month replay returned -10.26%. Buying is paused, exits still run."
+  },
+  {
+   "level": "warn",
+   "supervisor": "Records watch",
+   "text": "This week's Excel journal hasn't been created yet."
   }
  ]
 }
