@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T04:17:23+00:00",
- "next_check": "2026-12-21T05:17:23+00:00",
+ "generated_at": "2026-12-21T12:00:43+00:00",
+ "next_check": "2026-12-21T13:00:43+00:00",
  "overall": "warn",
  "supervisors": [
   {
@@ -25,11 +25,11 @@
    "checks": [
     {
      "status": "ok",
-     "text": "Agent ran 1 min ago."
+     "text": "Agent ran 0 min ago."
     },
     {
      "status": "ok",
-     "text": "Funnel normal: 13,199 \u2192 5,000 \u2192 500 \u2192 11 buy-ready (4+/5 green)."
+     "text": "Funnel normal: 13,196 \u2192 5,000 \u2192 500 \u2192 11 buy-ready (4+/5 green)."
     },
     {
      "status": "ok",
@@ -63,15 +63,15 @@
   {
    "name": "Records watch",
    "role": "Journal, Excel and PDF reports, storage",
-   "status": "warn",
+   "status": "ok",
    "checks": [
     {
      "status": "ok",
      "text": "Journal complete: 1152 order(s) recorded."
     },
     {
-     "status": "warn",
-     "text": "This week's Excel journal hasn't been created yet."
+     "status": "ok",
+     "text": "This week's Excel journal exists."
     },
     {
      "status": "ok",
@@ -96,11 +96,6 @@
    "level": "warn",
    "supervisor": "Trade watch",
    "text": "Master switch OFF: the 6-month replay returned -10.26%. Buying is paused, exits still run."
-  },
-  {
-   "level": "warn",
-   "supervisor": "Records watch",
-   "text": "This week's Excel journal hasn't been created yet."
   }
  ]
 }

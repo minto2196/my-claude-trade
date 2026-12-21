@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T04:17:23+00:00",
+ "generated_at": "2026-12-21T12:00:43+00:00",
  "branch": "main",
  "folder": "trade-records",
  "files": [
@@ -70,6 +70,12 @@
    "name": "monthly-report_2026-10_October.pdf"
   },
   {
+   "path": "excel/2026-W52_2026-12-21.xlsx",
+   "kind": "weekly_excel",
+   "bytes": 10276,
+   "name": "2026-W52_2026-12-21.xlsx"
+  },
+  {
    "path": "excel/2026-W51_2026-12-14.xlsx",
    "kind": "weekly_excel",
    "bytes": 16481,
@@ -80,19 +86,17 @@
    "kind": "weekly_excel",
    "bytes": 21023,
    "name": "2026-W50_2026-12-07.xlsx"
-  },
-  {
-   "path": "excel/2026-W49_2026-11-30.xlsx",
-   "kind": "weekly_excel",
-   "bytes": 53593,
-   "name": "2026-W49_2026-11-30.xlsx"
   }
  ],
- "size_bytes": 3464573,
+ "size_bytes": 3421322,
  "git_bytes": 0,
  "limit_bytes": 1073741824,
  "warning": null,
- "made_this_run": [],
- "removed_this_run": [],
+ "made_this_run": [
+  "excel/2026-W52_2026-12-21.xlsx"
+ ],
+ "removed_this_run": [
+  "excel/2026-W49_2026-11-30.xlsx"
+ ],
  "journal_orders": 1152
 }
