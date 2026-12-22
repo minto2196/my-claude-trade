@@ -8,14 +8,14 @@
   "low": 5.0,
   "high": 5.0
  },
- "checks": 154,
+ "checks": 165,
  "actions_today": [],
  "state": "watching",
  "next_open": "2026-12-22T14:30:00+00:00",
- "generated_at": "2026-12-22T17:03:00+00:00",
+ "generated_at": "2026-12-22T17:14:00+00:00",
  "style": "swing",
  "style_why": null,
- "minutes_to_close": 237,
+ "minutes_to_close": 226,
  "groups": [],
  "counts": {
   "safe": 0,
