@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T22:01:54+00:00",
- "next_check": "2026-12-22T23:01:54+00:00",
+ "generated_at": "2026-12-22T23:56:28+00:00",
+ "next_check": "2026-12-23T00:56:28+00:00",
  "overall": "warn",
  "supervisors": [
   {
@@ -29,7 +29,7 @@
     },
     {
      "status": "ok",
-     "text": "Funnel normal: 13,195 \u2192 5,000 \u2192 500 \u2192 11 buy-ready (4+/5 green)."
+     "text": "Funnel normal: 13,195 \u2192 5,000 \u2192 500 \u2192 10 buy-ready (4+/5 green)."
     },
     {
      "status": "ok",
@@ -75,7 +75,7 @@
     },
     {
      "status": "ok",
-     "text": "Repository storage 18.2 MB of 1 GB."
+     "text": "Repository storage 18.4 MB of 1 GB."
     }
    ]
   },
@@ -86,7 +86,7 @@
    "checks": [
     {
      "status": "ok",
-     "text": "1 run(s) in the last 3 hours, none failed."
+     "text": "2 run(s) in the last 3 hours, none failed, longest gap 115 min."
     }
    ]
   }
