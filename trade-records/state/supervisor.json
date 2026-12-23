@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T16:02:42+00:00",
- "next_check": "2026-12-23T17:02:42+00:00",
+ "generated_at": "2026-12-23T21:16:01+00:00",
+ "next_check": "2026-12-23T22:16:01+00:00",
  "overall": "warn",
  "supervisors": [
   {
@@ -29,15 +29,15 @@
     },
     {
      "status": "ok",
-     "text": "Funnel normal: 13,199 \u2192 5,000 \u2192 500 \u2192 15 buy-ready (4+/5 green)."
+     "text": "Funnel normal: 13,199 \u2192 5,000 \u2192 500 \u2192 14 buy-ready (4+/5 green)."
     },
     {
      "status": "ok",
-     "text": "89% of stocks pass 'data is real'."
+     "text": "90% of stocks pass 'data is real'."
     },
     {
      "status": "ok",
-     "text": "Time machine judged the shortlist: 173 of 500 have a green past."
+     "text": "Time machine judged the shortlist: 172 of 500 have a green past."
     }
    ]
   },
@@ -87,10 +87,6 @@
     {
      "status": "ok",
      "text": "1 run(s) in the last 3 hours, none failed."
-    },
-    {
-     "status": "ok",
-     "text": "Every-minute watchdog alive: 88 checks today, last saved 6 min ago."
     }
    ]
   }
