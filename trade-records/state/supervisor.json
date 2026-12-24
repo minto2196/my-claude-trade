@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T07:51:47+00:00",
- "next_check": "2026-12-24T08:51:47+00:00",
+ "generated_at": "2026-12-24T15:13:50+00:00",
+ "next_check": "2026-12-24T16:13:50+00:00",
  "overall": "warn",
  "supervisors": [
   {
@@ -29,7 +29,7 @@
     },
     {
      "status": "ok",
-     "text": "Funnel normal: 13,212 \u2192 5,000 \u2192 500 \u2192 14 buy-ready (4+/5 green)."
+     "text": "Funnel normal: 13,191 \u2192 5,000 \u2192 500 \u2192 18 buy-ready (4+/5 green)."
     },
     {
      "status": "ok",
@@ -37,7 +37,7 @@
     },
     {
      "status": "ok",
-     "text": "Time machine judged the shortlist: 172 of 500 have a green past."
+     "text": "Time machine judged the shortlist: 171 of 500 have a green past."
     }
    ]
   },
@@ -87,6 +87,10 @@
     {
      "status": "ok",
      "text": "1 run(s) in the last 3 hours, none failed."
+    },
+    {
+     "status": "ok",
+     "text": "Every-minute watchdog alive: 32 checks today, last saved 12 min ago."
     }
    ]
   }
