@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T07:12:27+00:00",
- "next_check": "2026-12-25T08:12:27+00:00",
+ "generated_at": "2026-12-25T14:49:23+00:00",
+ "next_check": "2026-12-25T15:49:23+00:00",
  "overall": "warn",
  "supervisors": [
   {
@@ -25,7 +25,7 @@
    "checks": [
     {
      "status": "ok",
-     "text": "Agent ran 1 min ago."
+     "text": "Agent ran 0 min ago."
     },
     {
      "status": "ok",
@@ -75,7 +75,7 @@
     },
     {
      "status": "ok",
-     "text": "Repository storage 17.7 MB of 1 GB."
+     "text": "Repository storage 17.8 MB of 1 GB."
     }
    ]
   },
