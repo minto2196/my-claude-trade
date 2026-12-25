@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T14:49:23+00:00",
- "next_check": "2026-12-25T15:49:23+00:00",
+ "generated_at": "2026-12-25T20:17:19+00:00",
+ "next_check": "2026-12-25T21:17:19+00:00",
  "overall": "warn",
  "supervisors": [
   {
@@ -14,7 +14,7 @@
     },
     {
      "status": "ok",
-     "text": "Portfolio snapshot is fresh (1 min old)."
+     "text": "Portfolio snapshot is fresh (0 min old)."
     }
    ]
   },
