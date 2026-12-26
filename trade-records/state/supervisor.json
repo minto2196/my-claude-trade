@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T18:15:44+00:00",
- "next_check": "2026-12-26T19:15:44+00:00",
+ "generated_at": "2026-12-26T22:03:11+00:00",
+ "next_check": "2026-12-26T23:03:11+00:00",
  "overall": "warn",
  "supervisors": [
   {
@@ -33,7 +33,7 @@
     },
     {
      "status": "ok",
-     "text": "90% of stocks pass 'data is real'."
+     "text": "89% of stocks pass 'data is real'."
     },
     {
      "status": "ok",
@@ -90,7 +90,7 @@
    "checks": [
     {
      "status": "ok",
-     "text": "2 run(s) in the last 3 hours, none failed, longest gap 125 min."
+     "text": "1 run(s) in the last 3 hours, none failed."
     }
    ]
   }
