@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T13:24:50+00:00",
+ "generated_at": "2026-12-26T16:10:38+00:00",
  "branch": "main",
  "folder": "trade-records",
  "files": [
@@ -100,14 +100,11 @@
    "name": "2026-W50_2026-12-07.xlsx"
   }
  ],
- "size_bytes": 3448508,
+ "size_bytes": 3449077,
  "git_bytes": 0,
  "limit_bytes": 1073741824,
  "warning": null,
- "made_this_run": [
-  "reports/2026/12-December/week-52_2026-12-21_to_2026-12-27.pdf",
-  "reports/2026/12-December/monthly-report_2026-12_December.pdf"
- ],
+ "made_this_run": [],
  "removed_this_run": [],
  "journal_orders": 1152
 }
