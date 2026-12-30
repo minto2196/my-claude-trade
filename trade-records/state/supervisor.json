@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T15:20:06+00:00",
- "next_check": "2026-12-30T16:20:06+00:00",
+ "generated_at": "2026-12-30T21:29:48+00:00",
+ "next_check": "2026-12-30T22:29:48+00:00",
  "overall": "warn",
  "supervisors": [
   {
@@ -29,11 +29,11 @@
     },
     {
      "status": "ok",
-     "text": "Funnel normal: 13,180 \u2192 5,000 \u2192 500 \u2192 15 buy-ready (4+/5 green)."
+     "text": "Funnel normal: 13,180 \u2192 5,000 \u2192 500 \u2192 14 buy-ready (4+/5 green)."
     },
     {
      "status": "ok",
-     "text": "91% of stocks pass 'data is real'."
+     "text": "92% of stocks pass 'data is real'."
     },
     {
      "status": "ok",
@@ -75,7 +75,7 @@
     },
     {
      "status": "ok",
-     "text": "Repository storage 17.9 MB of 1 GB."
+     "text": "Repository storage 18.0 MB of 1 GB."
     }
    ]
   },
@@ -87,10 +87,6 @@
     {
      "status": "ok",
      "text": "1 run(s) in the last 3 hours, none failed."
-    },
-    {
-     "status": "ok",
-     "text": "Every-minute watchdog alive: 44 checks today, last saved 7 min ago."
     }
    ]
   }
