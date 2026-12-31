@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T01:54:09+00:00",
- "next_check": "2026-12-31T02:54:09+00:00",
+ "generated_at": "2026-12-31T08:57:04+00:00",
+ "next_check": "2026-12-31T09:57:04+00:00",
  "overall": "warn",
  "supervisors": [
   {
@@ -29,11 +29,11 @@
     },
     {
      "status": "ok",
-     "text": "Funnel normal: 13,180 \u2192 5,000 \u2192 500 \u2192 14 buy-ready (4+/5 green)."
+     "text": "Funnel normal: 13,179 \u2192 5,000 \u2192 500 \u2192 14 buy-ready (4+/5 green)."
     },
     {
      "status": "ok",
-     "text": "92% of stocks pass 'data is real'."
+     "text": "91% of stocks pass 'data is real'."
     },
     {
      "status": "ok",
@@ -86,7 +86,7 @@
    "checks": [
     {
      "status": "ok",
-     "text": "2 run(s) in the last 3 hours, none failed, longest gap 79 min."
+     "text": "1 run(s) in the last 3 hours, none failed."
     }
    ]
   }
