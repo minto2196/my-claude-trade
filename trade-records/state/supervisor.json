@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-01T00:53:39+00:00",
- "next_check": "2027-01-01T01:53:39+00:00",
- "overall": "alert",
+ "generated_at": "2027-01-01T03:14:55+00:00",
+ "next_check": "2027-01-01T04:14:55+00:00",
+ "overall": "warn",
  "supervisors": [
   {
    "name": "Data watch",
@@ -14,7 +14,7 @@
     },
     {
      "status": "ok",
-     "text": "Portfolio snapshot is fresh (1 min old)."
+     "text": "Portfolio snapshot is fresh (0 min old)."
     }
    ]
   },
@@ -29,7 +29,7 @@
     },
     {
      "status": "ok",
-     "text": "Funnel normal: 13,179 \u2192 5,000 \u2192 500 \u2192 14 buy-ready (4+/5 green)."
+     "text": "Funnel normal: 13,172 \u2192 5,000 \u2192 500 \u2192 14 buy-ready (4+/5 green)."
     },
     {
      "status": "ok",
@@ -82,11 +82,11 @@
   {
    "name": "Schedule watch",
    "role": "GitHub Actions runs and gaps",
-   "status": "alert",
+   "status": "ok",
    "checks": [
     {
-     "status": "alert",
-     "text": "1 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/53049580431"
+     "status": "ok",
+     "text": "2 run(s) in the last 3 hours, none failed, longest gap 142 min."
     }
    ]
   }
@@ -96,11 +96,6 @@
    "level": "warn",
    "supervisor": "Trade watch",
    "text": "Master switch OFF: the 6-month replay returned -1.36%. Buying is paused, exits still run."
-  },
-  {
-   "level": "alert",
-   "supervisor": "Schedule watch",
-   "text": "1 failed run(s) in the last 3 hours. Latest: https://github.com/minto2196/my-claude-trade/actions/runs/53049580431"
   }
  ]
 }
