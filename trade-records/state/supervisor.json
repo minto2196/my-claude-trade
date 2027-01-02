@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-02T07:04:14+00:00",
- "next_check": "2027-01-02T08:04:14+00:00",
+ "generated_at": "2027-01-02T14:24:57+00:00",
+ "next_check": "2027-01-02T15:24:57+00:00",
  "overall": "warn",
  "supervisors": [
   {
@@ -52,7 +52,7 @@
     },
     {
      "status": "warn",
-     "text": "Master switch OFF: the 6-month replay returned -1.36%. Buying is paused, exits still run."
+     "text": "Master switch OFF: the 6-month replay returned -12.96%. Buying is paused, exits still run."
     },
     {
      "status": "ok",
@@ -75,7 +75,11 @@
     },
     {
      "status": "ok",
-     "text": "Repository storage 17.8 MB of 1 GB."
+     "text": "This week's PDF report is filed."
+    },
+    {
+     "status": "ok",
+     "text": "Repository storage 17.9 MB of 1 GB."
     }
    ]
   },
@@ -95,7 +99,7 @@
   {
    "level": "warn",
    "supervisor": "Trade watch",
-   "text": "Master switch OFF: the 6-month replay returned -1.36%. Buying is paused, exits still run."
+   "text": "Master switch OFF: the 6-month replay returned -12.96%. Buying is paused, exits still run."
   }
  ]
 }
